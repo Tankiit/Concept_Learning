@@ -34,3 +34,16 @@ def test_distillation_dataset_real_rows_first():
     assert X_tr.shape == (160,4)
     assert np.array_equal(X_tr[:40], X) and np.array_equal(y_tr[:40], y)
     assert np.array_equal(y_tr[40:],teacher.predict(X_tr[40:]))
+
+def test_augment_flip_count():
+    X = _X(50)
+    cols = attribute_columns(NAMES)
+    X_rep = np.repeat(X,5,axis = 0)
+    X_aug = augment(X,cols,5,2,np.random.RandomState(0))
+    n_obs = (X_rep[:,cols]!=0).sum(axis=1)
+    n_changed = (X_aug != X_rep).sum(axis=1)
+    assert np.array_equal(X_aug == 0, X_rep == 0)
+    assert np.all(n_changed[n_obs == 0] == 0)
+    assert np.all((n_changed[n_obs > 0] >= 1) & (n_changed <= np.minimum(2,n_obs))[n_obs > 0])
+    assert(n_changed == 2).any()
+    augment(X,cols, 5, 1, np.random.RandomState(0))

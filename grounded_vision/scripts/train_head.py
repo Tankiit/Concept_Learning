@@ -81,22 +81,22 @@ def main():
         print(f"WARNING: {n_missing} training samples missing from feature cache were skipped.")
     print(f"--> Compiled {len(dbs)} grounded databases.")
 
-    X_train = compiler.compile_batch(dbs, use_probabilities=False)
-    y_train = np.array(labels)
-    X_real = X_train
-    y_real = y_train
+    X_real = compiler.compile_batch(dbs, use_probabilities=False)
+    y_real = np.array(labels)
 
+    min_leaf = cfg["reasoning"].get("min_samples_leaf", 3)
     dcfg = cfg["reasoning"].get("distillation", {})
     distill = dcfg.get("enabled",False)
+    X_train, y_train, teacher = X_real, y_real, None
     if distill:
         X_train, y_train, teacher = distillation_dataset(X_real, y_real, compiler.feature_names, dcfg, 
-            min_samples_leaf=cfg["reasoning"].get("min_samples_leaf",4),
+            min_samples_leaf=min_leaf,
             seed = cfg["experiment"].get("seed",42),
         )
     tree_cfg = cfg["reasoning"]
     tree_head = CertifiableTreeHead(
         max_depth=dcfg.get("student_max_depth", 20) if distill else tree_cfg.get("max_depth", 10),
-        min_samples_leaf=tree_cfg.get("min_samples_leaf", 3),
+        min_samples_leaf=min_leaf,
         criterion=tree_cfg.get("criterion", "gini"),
         feature_names=compiler.feature_names,
         class_names=class_names,
