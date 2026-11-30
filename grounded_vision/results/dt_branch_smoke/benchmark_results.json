@@ -1,0 +1,66 @@
+{
+  "experiment_name": "cub_dt_smoke",
+  "representation": "bound",
+  "region_mode": "gt",
+  "n_test_samples": 60,
+  "perception": {
+    "mean_part_iou": 0.048623543758924616,
+    "part_localization_accuracy_pck": 0.006666666666666667,
+    "attribute_accuracy": 0.48988095238095236,
+    "attribute_precision": 0.12276519666269368,
+    "attribute_recall": 0.45982142857142855,
+    "attribute_f1": 0.19379115710253997,
+    "part_breakdown_iou": {
+      "back": 0.02154562040512504,
+      "beak": 0.05425529185121478,
+      "belly": 0.06676047537569203,
+      "breast": 0.05739321929291919,
+      "crown": 0.07187440813453222,
+      "forehead": 0.022223032664600902,
+      "left_eye": 0.0007050107491013944,
+      "left_leg": 0.006190442028084161,
+      "left_wing": 0.1890869553182323,
+      "nape": 0.029664170068662232,
+      "right_eye": 0.013142378560016934,
+      "right_leg": 0.011708129115745798,
+      "right_wing": 0.09392376545693303,
+      "tail": 0.0782393549004531,
+      "throat": 0.012640902462556136
+    }
+  },
+  "classification": {
+    "accuracy": 0.36666666666666664,
+    "macro_f1": 0.08123385012919897,
+    "micro_f1": 0.36666666666666664,
+    "expected_calibration_error": 0.44087301587301586
+  },
+  "explanations": {
+    "num_evaluated_samples": 60,
+    "sufficiency_rate": 1.0,
+    "mean_sparsity_conditions": 8.25,
+    "std_sparsity_conditions": 1.62916133843971,
+    "nl_faithful_rate": 1.0,
+    "nl_mean_precision": 1.0,
+    "nl_mean_recall": 1.0,
+    "nl_hallucination_rate": 0.0,
+    "nl_audit_modes": {
+      "claim-binding": {
+        "n": 60,
+        "faithful_rate": 1.0,
+        "hallucination_rate": 0.0
+      }
+    }
+  },
+  "interventions": {
+    "num_samples_evaluated": 60,
+    "intervened_features_count": 5,
+    "mean_prediction_flip_rate": 0.03666666666666667,
+    "feature_flip_rates": {
+      "beak:bill_color=black": 0.016666666666666666,
+      "beak:bill_color=yellow": 0.016666666666666666,
+      "beak:bill_shape=cone": 0.0,
+      "beak:bill_shape=curved": 0.0,
+      "beak:bill_shape=dagger": 0.15
+    }
+  }
+}

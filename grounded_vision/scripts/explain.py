@@ -62,7 +62,7 @@ def main():
     part_detector, attr_reader, prototype_bank, pmeta = load_perception(cache_dir, embed_dim, attributes=attributes)
     if not pmeta["checkpoint_loaded"]:
         print("WARNING: explaining with untrained perception readers.")
-    provider = FeatureProvider(cache_dir, "test", backbone=backbone)
+    provider = FeatureProvider(cache_dir, "test", backbone=backbone, dataset=dataset)
 
     # 1-2. Perception + grounding (shared pipeline path)
     result = perceive_sample(

@@ -1,0 +1,18 @@
+{
+  "n_train_samples": 5994,
+  "n_attributes": 28,
+  "part_visibility_accuracy": 0.5603047609329224,
+  "attribute_accuracy_train": 0.49281386065838584,
+  "attribute_accuracy_by_region": {
+    "beak": 0.4907737672328949,
+    "breast": 0.5510497093200684,
+    "crown": 0.53783118724823,
+    "forehead": 0.3150220513343811,
+    "left_wing": 0.49152371287345886,
+    "right_wing": 0.5804042220115662,
+    "tail": 0.3031092882156372,
+    "belly": 0.5578386187553406
+  },
+  "attributes_with_fitted_prototypes": 28,
+  "patch_transform": "whiten"
+}

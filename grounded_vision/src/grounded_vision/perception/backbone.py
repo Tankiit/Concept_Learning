@@ -107,12 +107,18 @@ class FrozenDINOBackbone(nn.Module):
                 patch_tokens = features_dict["x_norm_patchtokens"]
                 return patch_tokens, cls_token, (H_grid, W_grid)
             except Exception:
-                # Fallback to direct forward if forward_features is not standard
+                # Retry with a plain forward: for ViTs this returns the token
+                # sequence [B, 1 + N_patches, D] (CLS + patches).
                 out = self.model(images)
-                # Approximate patch tokens by reshaping if needed
                 cls_token = out if out.ndim == 2 else out[:, 0]
-                patch_tokens = torch.randn(B, H_grid * W_grid, self.embedding_dim, device=self.device)
-                return patch_tokens, cls_token, (H_grid, W_grid)
+                if out.ndim == 3 and out.shape[1] > 1:
+                    patch_tokens = out[:, 1:, :]
+                    return patch_tokens, cls_token, (H_grid, W_grid)
+                raise RuntimeError(
+                    f"{self.model_name}: backbone forward returned no patch tokens "
+                    f"(shape {tuple(out.shape)}); refusing to substitute random "
+                    f"tokens (silent garbage would corrupt every downstream concept)."
+                ) from None
         else:
             # Mock projection: [B, D, H_grid, W_grid] -> [B, N_patches, D]
             x = self.patch_embed(images)
