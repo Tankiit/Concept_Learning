@@ -531,7 +531,7 @@ def main():
         def blk(setting, k):
             return next(b for b in blocks if b["setting"] == setting and b["K"] == k)
         verdicts = None
-        if seed == 42:
+        if seed == 42 and any(b["setting"] == "T_tree_head" and b["K"] == 4 for b in blocks):
             bt = blk("T_tree_head", 4)
             ar = bt["arm_raw"]
             verdicts = {

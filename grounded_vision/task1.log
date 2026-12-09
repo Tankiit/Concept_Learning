@@ -1,0 +1,67 @@
+SKIP (exists, not overwriting): /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task1_cbcem_K20_50.json
+PASS: audit pipeline wrote task1_cbcem_K20_50.json
++ /home/samymodeliar/Documents/Concept_Learning/grounded_vision/.venv/bin/python /home/samymodeliar/Documents/Concept_Learning/grounded_vision/scripts/run_x2_uncertainty.py --cache-dir cache/cub_bound_local --data-dir data/CUB_200_2011 --out /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task1_x2_K20_50_200.json --classes 20,50,200 --seeds 42
+==> seed 42: pooling train 5994 / test 5794
+--> seed 42: readers trained
+--> seed 42 T_tree_head K=20: RAW q 0.023 cov@.05 0.000 stab 0.063 ham 11.8 | CAL q 0.054 cov@.05 0.000 stab 0.111 ham 7.0
+--> seed 42 D_distilled K=20: RAW q 0.098 cov@.05 0.000 stab 0.104 ham 11.8 | CAL q 0.277 cov@.05 0.002 stab 0.281 ham 7.0
+--> seed 42 T_tree_head K=50: RAW q 0.015 cov@.05 0.000 stab 0.031 ham 11.7 | CAL q 0.038 cov@.05 0.000 stab 0.066 ham 7.0
+--> seed 42 D_distilled K=50: RAW q 0.097 cov@.05 0.001 stab 0.100 ham 11.7 | CAL q 0.316 cov@.05 0.029 stab 0.317 ham 7.0
+--> seed 42 T_tree_head K=200: RAW q 0.004 cov@.05 0.000 stab 0.009 ham 11.8 | CAL q 0.021 cov@.05 0.000 stab 0.030 ham 7.0
+--> seed 42 D_distilled K=200: RAW q 0.090 cov@.05 0.000 stab 0.090 ham 11.8 | CAL q 0.453 cov@.05 0.030 stab 0.453 ham 7.0
+saved: /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task1_x2_K20_50_200.json
+done
+PASS: X2 pipeline wrote task1_x2_K20_50_200.json
++ /home/samymodeliar/Documents/Concept_Learning/grounded_vision/.venv/bin/python /home/samymodeliar/Documents/Concept_Learning/grounded_vision/scripts/abstention_curves.py --x2 /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task1_x2_K20_50_200.json --audit /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task1_cbcem_K20_50.json --out /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task1_abstention_K20_50.json
+block T_tree_head/K20
+block D_distilled/K20
+block T_tree_head/K50
+
+T_tree_head/K20: n=515, raw joint support 0.068 (35/515)
+   cov               A_ir               A_cq              B_cal              C_raw             D_rand
+ 0.050 0.385 [0.12,0.62] k=26 0.000 [0.00,0.08] k=26 0.500 [0.27,0.65] k=26 0.077 [0.00,0.19] k=26 0.068 [0.00,0.19] k=26
+ 0.100 0.404 [0.25,0.54] k=52 0.038 [0.00,0.08] k=52 0.385 [0.25,0.50] k=52 0.077 [0.02,0.15] k=52 0.068 [0.00,0.13] k=52
+ 0.140 0.319 [0.21,0.44] k=72 0.028 [0.00,0.08] k=72 0.333 [0.22,0.46] k=72 0.083 [0.03,0.15] k=72 0.068 [0.01,0.12] k=72
+ 0.200 0.262 [0.17,0.35] k=103 0.049 [0.01,0.10] k=103 0.252 [0.17,0.35] k=103 0.058 [0.02,0.12] k=103 0.068 [0.02,0.12] k=103
+ 0.300 0.182 [0.12,0.25] k=154 0.032 [0.01,0.06] k=154 0.188 [0.12,0.25] k=154 0.078 [0.04,0.12] k=154 0.068 [0.03,0.11] k=154
+ 0.500 0.128 [0.09,0.17] k=258 0.039 [0.02,0.06] k=258 0.120 [0.08,0.16] k=258 0.074 [0.05,0.11] k=258 0.068 [0.04,0.10] k=258
+
+D_distilled/K20: n=515, raw joint support 0.305 (157/515)
+   cov               A_ir               A_cq              B_cal              C_raw             D_rand
+ 0.050 0.692 [0.54,0.88] k=26 0.154 [0.04,0.31] k=26 0.615 [0.46,0.85] k=26 0.346 [0.15,0.54] k=26 0.305 [0.15,0.50] k=26
+ 0.100 0.731 [0.62,0.85] k=52 0.096 [0.04,0.19] k=52 0.731 [0.60,0.85] k=52 0.500 [0.33,0.62] k=52 0.305 [0.19,0.44] k=52
+ 0.140 0.722 [0.62,0.83] k=72 0.069 [0.03,0.17] k=72 0.750 [0.64,0.85] k=72 0.431 [0.32,0.56] k=72 0.305 [0.19,0.42] k=72
+ 0.200 0.738 [0.63,0.81] k=103 0.078 [0.03,0.14] k=103 0.699 [0.61,0.80] k=103 0.379 [0.28,0.49] k=103 0.305 [0.22,0.40] k=103
+ 0.300 0.701 [0.60,0.75] k=154 0.052 [0.02,0.09] k=154 0.675 [0.60,0.76] k=154 0.377 [0.29,0.45] k=154 0.305 [0.23,0.38] k=154
+ 0.500 0.554 [0.49,0.62] k=258 0.182 [0.11,0.21] k=258 0.554 [0.48,0.62] k=258 0.364 [0.30,0.42] k=258 0.305 [0.25,0.36] k=258
+
+T_tree_head/K50: n=600, raw joint support 0.035 (21/600)
+   cov               A_ir               A_cq              B_cal              C_raw             D_rand
+ 0.050 0.167 [0.03,0.30] k=30 0.100 [0.00,0.20] k=30 0.233 [0.10,0.40] k=30 0.100 [0.00,0.23] k=30 0.035 [0.00,0.10] k=30
+ 0.100 0.167 [0.07,0.25] k=60 0.050 [0.00,0.12] k=60 0.183 [0.08,0.28] k=60 0.067 [0.02,0.13] k=60 0.035 [0.00,0.08] k=60
+ 0.140 0.131 [0.06,0.21] k=84 0.060 [0.01,0.11] k=84 0.143 [0.07,0.23] k=84 0.060 [0.01,0.12] k=84 0.035 [0.00,0.08] k=84
+ 0.200 0.092 [0.04,0.15] k=120 0.050 [0.01,0.08] k=120 0.125 [0.07,0.18] k=120 0.050 [0.02,0.09] k=120 0.035 [0.01,0.07] k=120
+ 0.300 0.067 [0.03,0.11] k=180 0.039 [0.01,0.07] k=180 0.106 [0.06,0.16] k=180 0.056 [0.02,0.09] k=180 0.035 [0.01,0.07] k=180
+ 0.500 0.067 [0.04,0.10] k=300 0.027 [0.01,0.05] k=300 0.067 [0.04,0.10] k=300 0.040 [0.02,0.07] k=300 0.035 [0.02,0.06] k=300
++ /home/samymodeliar/Documents/Concept_Learning/grounded_vision/.venv/bin/python /home/samymodeliar/Documents/Concept_Learning/grounded_vision/scripts/abstention_curves.py --x2 /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task1_x2_K20_50_200.json --audit /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/cbm_cem_audit_K200.json --out /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task1_abstention_K200.json
+block T_tree_head/K200
+  WARNING: 81 sid reason mismatches skipped
+
+T_tree_head/K200: n=519, raw joint support 0.013 (7/519)
+   cov               A_ir               A_cq              B_cal              C_raw             D_rand
+ 0.050 0.115 [0.00,0.23] k=26 0.038 [0.00,0.12] k=26 0.077 [0.00,0.19] k=26 0.038 [0.00,0.15] k=26 0.013 [0.00,0.08] k=26
+ 0.100 0.058 [0.00,0.13] k=52 0.019 [0.00,0.06] k=52 0.077 [0.02,0.15] k=52 0.058 [0.00,0.13] k=52 0.013 [0.00,0.06] k=52
+ 0.140 0.041 [0.00,0.10] k=73 0.014 [0.00,0.04] k=73 0.068 [0.01,0.14] k=73 0.041 [0.00,0.10] k=73 0.013 [0.00,0.04] k=73
+ 0.200 0.029 [0.00,0.07] k=104 0.010 [0.00,0.03] k=104 0.048 [0.01,0.10] k=104 0.038 [0.01,0.08] k=104 0.013 [0.00,0.04] k=104
+ 0.300 0.019 [0.00,0.04] k=156 0.006 [0.00,0.02] k=156 0.032 [0.01,0.06] k=156 0.026 [0.01,0.05] k=156 0.013 [0.00,0.03] k=156
+ 0.500 0.012 [0.00,0.03] k=260 0.015 [0.00,0.03] k=260 0.023 [0.01,0.04] k=260 0.019 [0.00,0.04] k=260 0.013 [0.00,0.03] k=260
+PASS: abstention curves written (never overwrote committed files)
+PASS: figure results/figures/task1_abstention_scaling.{png,pdf}
+
+== Pre-registered verdicts (criteria fixed in CVPR2027_PREREG_TASK_RUNS.md) ==
+K=20: GRACEFUL  B@0.14 = 0.333 [0.22,0.46] (n=72, correct=24) vs 2xR = 0.136 (R = 35/515 = 0.068)
+K=50: GRACEFUL  B@0.14 = 0.143 [0.07,0.23] (n=84, correct=12) vs 2xR = 0.070 (R = 21/600 = 0.035)
+K=200: AMBIGUOUS  B@0.14 = 0.068 [0.01,0.14] (n=73, correct=5) vs 2xR = 0.027 (R = 7/519 = 0.013)
+PASS: verdict file written; SEND THESE NUMBERS NOW
+
+== TASK RESULT: PASS ==

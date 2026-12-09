@@ -58,6 +58,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--cache-dir", default=common.DEFAULT_CACHE)
     ap.add_argument("--data-dir", default=common.DEFAULT_DATA)
+    ap.add_argument("--resume", action="store_true",
+                    help="reuse draw outputs already written by an interrupted run (never overwrites)")
     args = ap.parse_args()
     checks = []
 
@@ -65,7 +67,9 @@ def main():
     for i, seed in enumerate(DRAW_SEEDS):
         ids = sorted(int(x) for x in np.random.RandomState(seed).choice(200, 4, replace=False))
         ids_s = ",".join(str(x) for x in ids)
-        out = common.out_path(f"task2_draw{i}_seed{seed}_ids{ids_s.replace(',', '-')}.json")
+        name = f"task2_draw{i}_seed{seed}_ids{ids_s.replace(',', '-')}.json"
+        existing = os.path.join(common.REPO, "results", name)
+        out = existing if args.resume and os.path.exists(existing) else common.out_path(name)
         common.run_pipeline("run_cbm_cem_audit.py", out, args.cache_dir, args.data_dir,
                             extra=["--classes", "4", "--class-ids", ids_s,
                                    "--settings", "T", "--seeds", "42"])

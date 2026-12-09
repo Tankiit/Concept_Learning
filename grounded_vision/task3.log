@@ -1,0 +1,32 @@
+pooling ...
+readers trained
+
+== K=4 (n=118) ==
+ delta         cov_forc         sup_kept          sup_min         cov_rank         sup_rank
+   0.5   30/118 = 0.254    30/30 = 1.000    30/30 = 1.000   30/118 = 0.254    30/30 = 1.000
+   0.6   30/118 = 0.254    30/30 = 1.000    30/30 = 1.000   30/118 = 0.254    30/30 = 1.000
+   0.7   30/118 = 0.254    30/30 = 1.000    30/30 = 1.000   30/118 = 0.254    30/30 = 1.000
+   0.8   30/118 = 0.254    30/30 = 1.000    30/30 = 1.000   30/118 = 0.254    30/30 = 1.000
+   0.9   30/118 = 0.254    30/30 = 1.000    30/30 = 1.000   30/118 = 0.254    30/30 = 1.000
+PASS: K=4: per-instance dump (118 rows, 5 deltas)
+
+== K=10 (n=243) ==
+ delta         cov_forc         sup_kept          sup_min         cov_rank         sup_rank
+   0.5   32/243 = 0.132    23/32 = 0.719    23/32 = 0.719   32/243 = 0.132    23/32 = 0.719
+   0.6   22/243 = 0.091    15/22 = 0.682    15/22 = 0.682   22/243 = 0.091    15/22 = 0.682
+   0.7   14/243 = 0.058     8/14 = 0.571     8/14 = 0.571   14/243 = 0.058     8/14 = 0.571
+   0.8   12/243 = 0.049     8/12 = 0.667     8/12 = 0.667   12/243 = 0.049     8/12 = 0.667
+   0.9    8/243 = 0.033      6/8 = 0.750      6/8 = 0.750    8/243 = 0.033      6/8 = 0.750
+PASS: K=10: per-instance dump (243 rows, 5 deltas)
+
+== committed guarantee_scaling trusted-only (per_instance arm) ==
+K=4 delta=0.7: coverage 0.2542372881355932 (n=30), P(kept true|covered)=0.06666666666666667
+K=4 delta=0.8: coverage 0.2542372881355932 (n=30), P(kept true|covered)=0.1
+K=4 delta=0.9: coverage 0.2542372881355932 (n=30), P(kept true|covered)=0.13333333333333333
+K=10 delta=0.7: coverage 0.06172839506172839 (n=15), P(kept true|covered)=0.06666666666666667
+K=10 delta=0.8: coverage 0.053497942386831275 (n=13), P(kept true|covered)=0.15384615384615385
+K=10 delta=0.9: coverage 0.0205761316872428 (n=5), P(kept true|covered)=0.0
+PASS: side-by-side printed vs guarantee_scaling
+PASS: wrote task3_forcing_sweep.json (interpretation stays with the lead)
+
+== TASK RESULT: PASS ==

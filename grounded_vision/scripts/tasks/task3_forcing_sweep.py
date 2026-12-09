@@ -6,7 +6,7 @@ region features, val-carve-out isotonic per concept, CART T depth12 on reader
 bits -- seed 42), then per test instance:
   - irreducible (greedy) reason from the decision path via FastBinaryTree.forces
   - delta sweep on polarity-aware calibrated p_true (val-fit ONLY):
-      kept      = reason literals with p_true >= delta
+      kept      = all literals read on the image with p_true >= delta
       forcing   = kept subset forces the prediction (the guarantee_scaling event)
       minimal   = greedy irreducible subset of kept
       ranking   = ALL reason literals >= delta (the abstention_curves rule)
@@ -182,7 +182,8 @@ def main():
         bits = (sc >= 0.5).astype(np.int64)
         for fi in part_feat_idx:
             bits[fi] = 1 if vis.get(feat_part[fi], 0.0) > 0.5 else 0
-        return bits, sc
+        read = sorted({fidx[n] for n in d} | set(part_feat_idx))
+        return bits, sc, read
 
     def gt_vec(gt, vis):
         b = {f"{a.part}:{a.attr_name}={a.value}": float(gt[j]) for j, a in enumerate(vocab)}
@@ -231,7 +232,7 @@ def main():
         fb = FastBinaryTree(dt)
         rows = []
         for s in sorted(te_ids):
-            bits, sc = bits_and_scores(te_pooled[s], te_vis[s])
+            bits, sc, read = bits_and_scores(te_pooled[s], te_vis[s])
             xg = gt_vec(te_gt[s], te_vis[s])
             pred = int(dt.predict(bits.reshape(1, -1))[0])
             _, reason = path_literals(dt, fb, bits, pred)
@@ -243,7 +244,10 @@ def main():
                                 for f, b in reason],
                    "deltas": {}}
             for d in DELTAS:
-                kept = [(l["f"], l["b"]) for l in rec["literals"] if l["p_true"] >= d]
+                # trusted set = every READ literal of the image with p_true >= d
+                # (same event as guarantee_scaling's per_instance arm), not the reason
+                kept = [(f, int(bits[f])) for f in read
+                        if p_true(f, int(bits[f]), sc[f]) >= d]
                 forcing = bool(kept) and fb.forces(dict(kept), pred)
                 minimal = list(kept)
                 i = 0
@@ -311,7 +315,7 @@ def main():
                       f"P(kept true|covered)={pi.get('p_kept_true_given_covered')}")
         checks.append(common.check("side-by-side printed vs guarantee_scaling", True))
 
-    out = common.out_path("task3_forcing_sweep.json")
+    out = common.out_path("task3_forcing_sweep_v2.json")
     json.dump({"deltas": DELTAS, "prereg": "E1-E3 in CVPR2027_PREREG_TASK_RUNS.md",
                "blocks": out_blocks}, open(out, "w"), indent=1)
     checks.append(common.check(f"wrote {os.path.basename(out)} (interpretation stays with the lead)", True))

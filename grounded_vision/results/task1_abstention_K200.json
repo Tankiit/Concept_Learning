@@ -1,0 +1,309 @@
+{
+ "protocol": {
+  "question": "Does abstention by literal reliability (A) beat calibrated (B) / raw (C) reader confidence and random (D) at matched coverage on joint premise support?",
+  "joins": "task1_x2_K20_50_200.json per_instance (min_conf_ord_cal/raw, lits_ord) x cbm_cem_audit_K200.json per_instance (annotation support) by sid, seed 42, reason-identity checked",
+  "scores": {
+   "A_ir": "min in-reason marginal annotation support (test-estimated, tree-conditioned; oracle-flavoured)",
+   "A_cq": "min per-concept reader accuracy (test-estimated, polarity-blind)",
+   "B": "min val-isotonic calibrated confidence over reason literals (deployment-honest)",
+   "C": "min raw confidence",
+   "D_random": "random order (expect the raw rate at every coverage)"
+  },
+  "bootstrap": "cluster over instances, 10000",
+  "coverages": [
+   0.05,
+   0.1,
+   0.14,
+   0.2,
+   0.3,
+   0.5
+  ]
+ },
+ "blocks": [
+  {
+   "setting": "T_tree_head",
+   "K": 200,
+   "n": 519,
+   "raw_joint": 0.01348747591522158,
+   "n_all_supported": 7,
+   "at_coverage": {
+    "0.050": {
+     "A_ir": {
+      "joint": 0.11538461538461539,
+      "k": 26,
+      "n_correct": 3.0,
+      "boot_pct": [
+       0.0,
+       0.23076923076923078
+      ]
+     },
+     "A_cq": {
+      "joint": 0.038461538461538464,
+      "k": 26,
+      "n_correct": 1.0,
+      "boot_pct": [
+       0.0,
+       0.11538461538461539
+      ]
+     },
+     "B": {
+      "joint": 0.07692307692307693,
+      "k": 26,
+      "n_correct": 2.0,
+      "boot_pct": [
+       0.0,
+       0.19230769230769232
+      ]
+     },
+     "C": {
+      "joint": 0.038461538461538464,
+      "k": 26,
+      "n_correct": 1.0,
+      "boot_pct": [
+       0.0,
+       0.15384615384615385
+      ]
+     },
+     "D_random": {
+      "joint": 0.01348747591522158,
+      "k": 26,
+      "boot_pct": [
+       0.0,
+       0.07692307692307693
+      ]
+     }
+    },
+    "0.100": {
+     "A_ir": {
+      "joint": 0.057692307692307696,
+      "k": 52,
+      "n_correct": 3.0,
+      "boot_pct": [
+       0.0,
+       0.1346153846153846
+      ]
+     },
+     "A_cq": {
+      "joint": 0.019230769230769232,
+      "k": 52,
+      "n_correct": 1.0,
+      "boot_pct": [
+       0.0,
+       0.057692307692307696
+      ]
+     },
+     "B": {
+      "joint": 0.07692307692307693,
+      "k": 52,
+      "n_correct": 4.0,
+      "boot_pct": [
+       0.019230769230769232,
+       0.15384615384615385
+      ]
+     },
+     "C": {
+      "joint": 0.057692307692307696,
+      "k": 52,
+      "n_correct": 3.0,
+      "boot_pct": [
+       0.0,
+       0.1346153846153846
+      ]
+     },
+     "D_random": {
+      "joint": 0.01348747591522158,
+      "k": 52,
+      "boot_pct": [
+       0.0,
+       0.057692307692307696
+      ]
+     }
+    },
+    "0.140": {
+     "A_ir": {
+      "joint": 0.0410958904109589,
+      "k": 73,
+      "n_correct": 3.0,
+      "boot_pct": [
+       0.0,
+       0.0958904109589041
+      ]
+     },
+     "A_cq": {
+      "joint": 0.0136986301369863,
+      "k": 73,
+      "n_correct": 1.0,
+      "boot_pct": [
+       0.0,
+       0.0410958904109589
+      ]
+     },
+     "B": {
+      "joint": 0.0684931506849315,
+      "k": 73,
+      "n_correct": 5.0,
+      "boot_pct": [
+       0.0136986301369863,
+       0.136986301369863
+      ]
+     },
+     "C": {
+      "joint": 0.0410958904109589,
+      "k": 73,
+      "n_correct": 3.0,
+      "boot_pct": [
+       0.0,
+       0.0958904109589041
+      ]
+     },
+     "D_random": {
+      "joint": 0.01348747591522158,
+      "k": 73,
+      "boot_pct": [
+       0.0,
+       0.0410958904109589
+      ]
+     }
+    },
+    "0.200": {
+     "A_ir": {
+      "joint": 0.028846153846153848,
+      "k": 104,
+      "n_correct": 3.0,
+      "boot_pct": [
+       0.0,
+       0.0673076923076923
+      ]
+     },
+     "A_cq": {
+      "joint": 0.009615384615384616,
+      "k": 104,
+      "n_correct": 1.0,
+      "boot_pct": [
+       0.0,
+       0.028846153846153848
+      ]
+     },
+     "B": {
+      "joint": 0.04807692307692308,
+      "k": 104,
+      "n_correct": 5.0,
+      "boot_pct": [
+       0.009615384615384616,
+       0.09615384615384616
+      ]
+     },
+     "C": {
+      "joint": 0.038461538461538464,
+      "k": 104,
+      "n_correct": 4.0,
+      "boot_pct": [
+       0.009615384615384616,
+       0.07692307692307693
+      ]
+     },
+     "D_random": {
+      "joint": 0.01348747591522158,
+      "k": 104,
+      "boot_pct": [
+       0.0,
+       0.038461538461538464
+      ]
+     }
+    },
+    "0.300": {
+     "A_ir": {
+      "joint": 0.019230769230769232,
+      "k": 156,
+      "n_correct": 3.0,
+      "boot_pct": [
+       0.0,
+       0.04487179487179487
+      ]
+     },
+     "A_cq": {
+      "joint": 0.00641025641025641,
+      "k": 156,
+      "n_correct": 1.0,
+      "boot_pct": [
+       0.0,
+       0.019230769230769232
+      ]
+     },
+     "B": {
+      "joint": 0.03205128205128205,
+      "k": 156,
+      "n_correct": 5.0,
+      "boot_pct": [
+       0.00641025641025641,
+       0.0641025641025641
+      ]
+     },
+     "C": {
+      "joint": 0.02564102564102564,
+      "k": 156,
+      "n_correct": 4.0,
+      "boot_pct": [
+       0.00641025641025641,
+       0.05128205128205128
+      ]
+     },
+     "D_random": {
+      "joint": 0.01348747591522158,
+      "k": 156,
+      "boot_pct": [
+       0.0,
+       0.03205128205128205
+      ]
+     }
+    },
+    "0.500": {
+     "A_ir": {
+      "joint": 0.011538461538461539,
+      "k": 260,
+      "n_correct": 3.0,
+      "boot_pct": [
+       0.0038461538461538464,
+       0.03461538461538462
+      ]
+     },
+     "A_cq": {
+      "joint": 0.015384615384615385,
+      "k": 260,
+      "n_correct": 4.0,
+      "boot_pct": [
+       0.0038461538461538464,
+       0.03076923076923077
+      ]
+     },
+     "B": {
+      "joint": 0.023076923076923078,
+      "k": 260,
+      "n_correct": 6.0,
+      "boot_pct": [
+       0.007692307692307693,
+       0.04230769230769231
+      ]
+     },
+     "C": {
+      "joint": 0.019230769230769232,
+      "k": 260,
+      "n_correct": 5.0,
+      "boot_pct": [
+       0.0038461538461538464,
+       0.038461538461538464
+      ]
+     },
+     "D_random": {
+      "joint": 0.01348747591522158,
+      "k": 260,
+      "boot_pct": [
+       0.0,
+       0.03076923076923077
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

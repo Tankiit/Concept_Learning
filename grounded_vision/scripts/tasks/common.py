@@ -14,9 +14,7 @@ import sys
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 # The audit/X2 pipelines need torch+torchvision+sklearn: the anaconda python has
 # the full stack; the repo venv (ltn_pyxai_starter) has pyxai but no torchvision.
-PIPE_PY = "/Users/tanmoy/anaconda3/bin/python"
-if not os.path.exists(PIPE_PY):
-    PIPE_PY = os.path.join(REPO, "ltn_pyxai_starter", ".venv", "bin", "python")
+PIPE_PY = os.environ.get("PIPE_PY", sys.executable)
 DEFAULT_CACHE = "/Users/tanmoy/research/data/grounded_vision_runs/cub_local_et"
 DEFAULT_DATA = "/Users/tanmoy/research/data/CUB_200_2011/CUB_200_2011"
 

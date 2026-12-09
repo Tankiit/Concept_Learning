@@ -1,0 +1,53 @@
++ /home/samymodeliar/Documents/Concept_Learning/grounded_vision/.venv/bin/python /home/samymodeliar/Documents/Concept_Learning/grounded_vision/scripts/run_cbm_cem_audit.py --cache-dir cache/cub_bound_local --data-dir data/CUB_200_2011 --out /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task2_draw0_seed1000_ids70-118-161-163.json --classes 4 --class-ids 70,118,161,163 --settings T --seeds 42
+==> seed 42: pooling train 5994 / test 5794
+--> seed 42: linear readers trained
+--> seed 42: reader concept accuracy mean 0.709 min 0.487
+--> seed 42 T_tree_head K=4: acc 0.840 | len 2.56 | P(sup) 0.336 | P(joint) 0.277 | P(joint,gnd) 0.277 | CBM 0.588 CEM 0.975 maj 0.244 | uniq 1.0
+saved: /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task2_draw0_seed1000_ids70-118-161-163.json
+done
+draw 0 (seed 1000, ids 70,118,161,163): P(all) = 40/119 = 0.336 [0.258, 0.425] | top literal beak:bill_color=yellow|0 in 49/79 failing (share 0.62, marginal 0.918) -> no
+PASS: draw 0: per-instance dump present (n=119)
++ /home/samymodeliar/Documents/Concept_Learning/grounded_vision/.venv/bin/python /home/samymodeliar/Documents/Concept_Learning/grounded_vision/scripts/run_cbm_cem_audit.py --cache-dir cache/cub_bound_local --data-dir data/CUB_200_2011 --out /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task2_draw1_seed1001_ids100-116-127-133.json --classes 4 --class-ids 100,116,127,133 --settings T --seeds 42
+==> seed 42: pooling train 5994 / test 5794
+--> seed 42: linear readers trained
+--> seed 42: reader concept accuracy mean 0.709 min 0.487
+--> seed 42 T_tree_head K=4: acc 0.771 | len 2.56 | P(sup) 0.431 | P(joint) 0.339 | P(joint,gnd) 0.312 | CBM 0.624 CEM 0.890 maj 0.275 | uniq 1.0
+saved: /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task2_draw1_seed1001_ids100-116-127-133.json
+done
+draw 1 (seed 1001, ids 100,116,127,133): P(all) = 47/109 = 0.431 [0.342, 0.525] | top literal crown:crown_color=white|0 in 58/62 failing (share 0.94, marginal 0.897) -> no
+PASS: draw 1: per-instance dump present (n=109)
++ /home/samymodeliar/Documents/Concept_Learning/grounded_vision/.venv/bin/python /home/samymodeliar/Documents/Concept_Learning/grounded_vision/scripts/run_cbm_cem_audit.py --cache-dir cache/cub_bound_local --data-dir data/CUB_200_2011 --out /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task2_draw2_seed1002_ids14-49-76-87.json --classes 4 --class-ids 14,49,76,87 --settings T --seeds 42
+==> seed 42: pooling train 5994 / test 5794
+--> seed 42: linear readers trained
+--> seed 42: reader concept accuracy mean 0.709 min 0.487
+--> seed 42 T_tree_head K=4: acc 0.898 | len 2.73 | P(sup) 0.271 | P(joint) 0.246 | P(joint,gnd) 0.246 | CBM 0.610 CEM 0.966 maj 0.254 | uniq 1.0
+saved: /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task2_draw2_seed1002_ids14-49-76-87.json
+done
+draw 2 (seed 1002, ids 14,49,76,87): P(all) = 32/118 = 0.271 [0.199, 0.358] | top literal beak:bill_color=yellow|0 in 56/86 failing (share 0.65, marginal 0.946) -> no
+PASS: draw 2: per-instance dump present (n=118)
++ /home/samymodeliar/Documents/Concept_Learning/grounded_vision/.venv/bin/python /home/samymodeliar/Documents/Concept_Learning/grounded_vision/scripts/run_cbm_cem_audit.py --cache-dir cache/cub_bound_local --data-dir data/CUB_200_2011 --out /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task2_draw3_seed1003_ids11-19-30-59.json --classes 4 --class-ids 11,19,30,59 --settings T --seeds 42
+==> seed 42: pooling train 5994 / test 5794
+--> seed 42: linear readers trained
+--> seed 42: reader concept accuracy mean 0.709 min 0.487
+--> seed 42 T_tree_head K=4: acc 0.851 | len 2.70 | P(sup) 0.386 | P(joint) 0.377 | P(joint,gnd) 0.377 | CBM 0.623 CEM 0.974 maj 0.228 | uniq 1.0
+saved: /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task2_draw3_seed1003_ids11-19-30-59.json
+done
+draw 3 (seed 1003, ids 11,19,30,59): P(all) = 44/114 = 0.386 [0.302, 0.478] | top literal beak:bill_color=yellow|0 in 58/70 failing (share 0.83, marginal 0.983) -> no
+PASS: draw 3: per-instance dump present (n=114)
++ /home/samymodeliar/Documents/Concept_Learning/grounded_vision/.venv/bin/python /home/samymodeliar/Documents/Concept_Learning/grounded_vision/scripts/run_cbm_cem_audit.py --cache-dir cache/cub_bound_local --data-dir data/CUB_200_2011 --out /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task2_draw4_seed1004_ids101-107-108-184.json --classes 4 --class-ids 101,107,108,184 --settings T --seeds 42
+==> seed 42: pooling train 5994 / test 5794
+--> seed 42: linear readers trained
+--> seed 42: reader concept accuracy mean 0.709 min 0.487
+--> seed 42 T_tree_head K=4: acc 0.867 | len 3.12 | P(sup) 0.267 | P(joint) 0.233 | P(joint,gnd) 0.200 | CBM 0.442 CEM 0.908 maj 0.250 | uniq 1.0
+saved: /home/samymodeliar/Documents/Concept_Learning/grounded_vision/results/task2_draw4_seed1004_ids101-107-108-184.json
+done
+draw 4 (seed 1004, ids 101,107,108,184): P(all) = 32/120 = 0.267 [0.196, 0.352] | top literal crown:crown_color=white|0 in 60/88 failing (share 0.68, marginal 0.933) -> no
+PASS: draw 4: per-instance dump present (n=120)
+
+== Pre-registered verdict: SUBSET-SPECIFIC (0/5 draws dominated) ==
+  note: draw 0 Wilson CI excludes the committed 25.4% [0.258, 0.425] -- body-only flag
+  note: draw 1 Wilson CI excludes the committed 25.4% [0.342, 0.525] -- body-only flag
+  note: draw 3 Wilson CI excludes the committed 25.4% [0.302, 0.478] -- body-only flag
+PASS: summary written to task2_subset_sensitivity.json
+
+== TASK RESULT: PASS ==

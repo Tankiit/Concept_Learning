@@ -47,20 +47,26 @@ def main():
     ap.add_argument("--audit-ks", default="20,50")
     ap.add_argument("--x2-ks", default="20,50,200")
     ap.add_argument("--x2-extra", default="", help="extra args for the X2 run, e.g. '--B 200'")
+    ap.add_argument("--resume", action="store_true",
+                    help="reuse pipeline outputs already written by an interrupted run (never overwrites)")
     args = ap.parse_args()
+
+    def pipe_out(name):
+        p = os.path.join(common.REPO, "results", name)
+        return p if args.resume and os.path.exists(p) else common.out_path(name)
 
     checks = []
     aks = args.audit_ks.replace(",", "_")
     xks = args.x2_ks.replace(",", "_")
 
     # 1+2: pipelines (new files only)
-    audit_out = common.out_path(f"task1_cbcem_K{aks}.json")
+    audit_out = pipe_out(f"task1_cbcem_K{aks}.json")
     common.run_pipeline("run_cbm_cem_audit.py", audit_out, args.cache_dir, args.data_dir,
                         extra=["--classes", args.audit_ks, "--settings", "T,D",
                                "--seeds", "42"])
     checks.append(common.check(f"audit pipeline wrote {os.path.basename(audit_out)}", True))
 
-    x2_out = common.out_path(f"task1_x2_K{xks}.json")
+    x2_out = pipe_out(f"task1_x2_K{xks}.json")
     extra = ["--classes", args.x2_ks, "--seeds", "42"]
     if args.x2_extra:
         extra += args.x2_extra.split()
