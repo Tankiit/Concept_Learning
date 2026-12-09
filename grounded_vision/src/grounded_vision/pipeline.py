@@ -11,7 +11,7 @@ from __future__ import annotations
 import os
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple, Any
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 import numpy as np
 import torch
@@ -51,6 +51,44 @@ def pick_device() -> str:
     if torch.backends.mps.is_available():
         return "mps"
     return "cpu"
+
+
+@dataclass
+class ImageSample:
+    """A single raw image with no dataset metadata (no GT boxes, parts, or label).
+
+    Lets perceive_sample run on any input image: region_mode must be
+    "predicted" (the PartDetector supplies boxes/visibility from the CLS
+    token), or "gt" with an empty part_boxes dict (only the whole-bird
+    region grounds then).
+    """
+    sample_id: int = -1
+    image: Any = None                      # PIL image, for evidence cards
+    image_tensor: Any = None               # [3, H, W] preprocessed tensor
+    label: int = -1
+    species_name: Optional[str] = None
+    part_boxes: Dict[str, Tuple[float, float, float, float]] = field(default_factory=dict)
+    part_visibilities: Dict[str, float] = field(default_factory=dict)
+
+
+@torch.no_grad()
+def features_for_image(
+    image_tensor: torch.Tensor,
+    backbone: FrozenDINOBackbone,
+    transform: Optional[PatchTransform] = None,
+) -> Tuple[torch.Tensor, torch.Tensor]:
+    """
+    Runs one raw image tensor [3, H, W] through the backbone and returns
+    (cls_token [1, D], feature_map [1, D, H_g, W_g]). The train-fitted patch
+    transform is applied to the feature map only; the CLS token stays raw
+    (the PartDetector reads it in the backbone's original space).
+    """
+    feats = extract_backbone_features(backbone, image_tensor.unsqueeze(0))
+    cls = feats["cls_token"].detach().float().cpu()
+    fmap = feats["feature_map"].detach().float().cpu()
+    if transform is not None:
+        fmap = transform.transform_feature_map(fmap)
+    return cls, fmap
 
 
 def load_class_names(data_dir: str) -> Optional[List[str]]:
@@ -131,7 +169,9 @@ def load_perception(
 class FeatureProvider:
     """
     Serves per-sample backbone features from the {split}_features.npz cache,
-    computing them with the live backbone only on cache misses.
+    computing them with the live backbone on cache misses when a dataset is
+    supplied (the image comes from dataset[idx], so the exact cache-time
+    transform is reproduced from the raw tensor).
 
     If the perception checkpoint carries a patch transform, get() returns the
     rotated (or whitened) feature map; the CLS token is left untouched (the PartDetector
@@ -145,10 +185,12 @@ class FeatureProvider:
         split: str,
         backbone: Optional[FrozenDINOBackbone] = None,
         transform: Any = None,
+        dataset: Any = None,
     ):
         self.cache_dir = cache_dir
         self.split = split
         self.backbone = backbone
+        self.dataset = dataset
         if transform is None:
             transform = load_patch_transform(cache_dir)
         self.transform: Optional[PatchTransform] = transform or None
@@ -167,6 +209,19 @@ class FeatureProvider:
             print(f"--> Feature cache loaded: {path} ({len(self.sample_ids)} samples)")
         else:
             print(f"--> No feature cache at {path}; will use live backbone for every sample.")
+        self._id_to_row: Optional[Dict[int, int]] = None
+        self._live: Dict[int, Tuple[torch.Tensor, torch.Tensor]] = {}
+
+    def _dataset_index_for(self, sample_id: int) -> Optional[int]:
+        """Maps sample_id -> dataset row via meta() when available (no image loads)."""
+        if self._id_to_row is None:
+            id_map: Dict[int, int] = {}
+            has_meta = hasattr(self.dataset, "meta")
+            for i in range(len(self.dataset)):
+                sid = int(self.dataset.meta(i)[0]) if has_meta else int(self.dataset[i].sample_id)
+                id_map[sid] = i
+            self._id_to_row = id_map
+        return self._id_to_row.get(int(sample_id))
 
     def get(self, sample_id: int) -> Tuple[torch.Tensor, torch.Tensor]:
         """Returns (cls_token [1, D], feature_map [1, D, H, W])."""
@@ -177,13 +232,23 @@ class FeatureProvider:
             if self.transform is not None:
                 fmap = self.transform.transform_feature_map(fmap)
             return cls, fmap
+        if self.backbone is not None and self.dataset is not None:
+            row = self._dataset_index_for(sample_id)
+            if row is not None:
+                if sample_id not in self._live:
+                    sample = self.dataset[row]
+                    self._live[int(sample_id)] = features_for_image(
+                        sample.image_tensor, self.backbone, self.transform)
+                cls, fmap = self._live[int(sample_id)]
+                return cls, fmap
         if self.backbone is None:
             raise KeyError(
                 f"sample {sample_id} not in {self.split} feature cache and no backbone provided"
             )
         raise KeyError(
             f"sample {sample_id} not in {self.split} feature cache; re-run cache_features.py "
-            f"with a larger --limit or --split all"
+            f"with a larger --limit or --split all, or pass a dataset to FeatureProvider "
+            f"so the backbone can compute it live"
         )
 
 
@@ -219,7 +284,7 @@ class PerceiveResult:
 
 def perceive_sample(
     sample,
-    provider: FeatureProvider,
+    provider: Optional[FeatureProvider],
     part_detector: PartDetector,
     attr_reader: AttributeReader,
     prototype_bank: AttributePrototypeBank,
@@ -227,15 +292,29 @@ def perceive_sample(
     probability_threshold: float = 0.5,
     include_relations: bool = False,
     attributes=None,
+    features: Optional[Tuple[torch.Tensor, torch.Tensor]] = None,
 ) -> PerceiveResult:
-    """Runs the shared perception -> predicate-grounding step for one sample."""
+    """Runs the shared perception -> predicate-grounding step for one sample.
+
+    `features` overrides provider.get(): pass the (cls_token, feature_map)
+    pair from features_for_image() to perceive a raw image that belongs to
+    no feature cache (provider may then be None).
+    """
     from .data.cub import CANONICAL_BOUND_ATTRIBUTES
     if attributes is None:
         attributes = CANONICAL_BOUND_ATTRIBUTES
-    cls_token, fmap = provider.get(sample.sample_id)
+    if features is not None:
+        cls_token, fmap = features
+    else:
+        if provider is None:
+            raise ValueError("perceive_sample needs a provider or an explicit features pair")
+        cls_token, fmap = provider.get(sample.sample_id)
     regions = regions_for_sample(sample, region_mode, part_detector, cls_token)
-    # Whole-bird vocabulary entries ground on a full-image region (subject bird_0)
-    if any(part == "bird" for _, part, _, _ in attributes) and region_mode != "predicted":
+    # Whole-bird vocabulary entries ground on a full-image region (subject bird_0).
+    # Added in every region mode: the PartDetector predicts only the 15 CUB parts,
+    # never a "bird" part, so predicted mode would otherwise leave every
+    # whole-bird attribute silently unobserved.
+    if any(part == "bird" for _, part, _, _ in attributes):
         if not any(r.part_name == "bird" for r in regions):
             regions = regions + [Region(id="region_bird", part_name="bird",
                                         bbox=(0.0, 0.0, 1.0, 1.0), confidence=1.0)]

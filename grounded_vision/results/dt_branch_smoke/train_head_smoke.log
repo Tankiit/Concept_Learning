@@ -1,0 +1,16 @@
+/Users/tanmoy/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/Users/tanmoy/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/Users/tanmoy/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+--> Building training dataset for mode: bound (num_features: 36)
+--> Patch transform 'whiten' active (train mean + full-rank covariance eigenbasis, unit variance per axis)
+--> Feature cache loaded: /Users/tanmoy/research/data/grounded_vision_runs/cub_dt_smoke/train_features.npz (5994 samples)
+--> Extracting grounded predicates for 400 training samples (regions=gt)...
+  0%|          | 0/400 [00:00<?, ?it/s]  2%|▏         | 6/400 [00:00<00:06, 57.95it/s]  6%|▌         | 23/400 [00:00<00:03, 120.46it/s] 10%|▉         | 38/400 [00:00<00:02, 131.33it/s] 13%|█▎        | 52/400 [00:00<00:03, 90.45it/s]  18%|█▊        | 72/400 [00:00<00:02, 119.33it/s] 24%|██▎       | 94/400 [00:00<00:02, 147.24it/s] 28%|██▊       | 113/400 [00:00<00:01, 159.22it/s] 34%|███▍      | 136/400 [00:00<00:01, 178.10it/s] 39%|███▉      | 155/400 [00:01<00:01, 163.36it/s] 45%|████▌     | 180/400 [00:01<00:01, 185.88it/s] 50%|█████     | 201/400 [00:01<00:01, 191.71it/s] 56%|█████▌    | 222/400 [00:01<00:00, 196.37it/s] 61%|██████    | 244/400 [00:01<00:00, 200.32it/s] 66%|██████▋   | 265/400 [00:01<00:00, 199.20it/s] 72%|███████▏  | 286/400 [00:01<00:00, 197.74it/s] 76%|███████▋  | 306/400 [00:01<00:00, 195.69it/s] 82%|████████▏ | 326/400 [00:01<00:00, 195.28it/s] 86%|████████▋ | 346/400 [00:02<00:00, 194.47it/s] 92%|█████████▏| 366/400 [00:02<00:00, 193.24it/s] 96%|█████████▋| 386/400 [00:02<00:00, 193.48it/s]100%|██████████| 400/400 [00:02<00:00, 173.73it/s]
+--> Compiled 400 grounded databases.
+--> Fitting CertifiableTreeHead...
+--> Training Complete! Train Accuracy: 79.75%
+--> Teacher train acc 83.50% | student fidelity to teacher 92.25%
+--> Model checkpoint saved to /Users/tanmoy/research/data/grounded_vision_runs/cub_dt_smoke/tree_head.pkl

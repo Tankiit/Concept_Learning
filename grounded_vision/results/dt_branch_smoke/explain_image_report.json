@@ -1,0 +1,516 @@
+{
+  "image": "/Users/tanmoy/research/data/CUB_200_2011/CUB_200_2011/images/001.Black_footed_Albatross/Black_Footed_Albatross_0046_18.jpg",
+  "region_mode": "predicted",
+  "patch_transform": "whiten",
+  "hierarchy": {
+    "bird": {
+      "species_hint": null,
+      "facts": [
+        {
+          "predicate": "has_part",
+          "attribute": null,
+          "value": "part_back_0",
+          "confidence": 0.8269,
+          "truth": true
+        },
+        {
+          "predicate": "has_part",
+          "attribute": null,
+          "value": "part_beak_0",
+          "confidence": 0.566,
+          "truth": true
+        },
+        {
+          "predicate": "has_part",
+          "attribute": null,
+          "value": "part_belly_0",
+          "confidence": 0.3767,
+          "truth": false
+        },
+        {
+          "predicate": "has_part",
+          "attribute": null,
+          "value": "part_breast_0",
+          "confidence": 0.6473,
+          "truth": true
+        },
+        {
+          "predicate": "has_part",
+          "attribute": null,
+          "value": "part_crown_0",
+          "confidence": 0.5953,
+          "truth": true
+        },
+        {
+          "predicate": "has_part",
+          "attribute": null,
+          "value": "part_forehead_0",
+          "confidence": 0.6415,
+          "truth": true
+        },
+        {
+          "predicate": "has_part",
+          "attribute": null,
+          "value": "part_left_eye_0",
+          "confidence": 0.4576,
+          "truth": false
+        },
+        {
+          "predicate": "has_part",
+          "attribute": null,
+          "value": "part_left_leg_0",
+          "confidence": 0.663,
+          "truth": true
+        },
+        {
+          "predicate": "has_part",
+          "attribute": null,
+          "value": "part_left_wing_0",
+          "confidence": 0.5648,
+          "truth": true
+        },
+        {
+          "predicate": "has_part",
+          "attribute": null,
+          "value": "part_nape_0",
+          "confidence": 0.5576,
+          "truth": true
+        },
+        {
+          "predicate": "has_part",
+          "attribute": null,
+          "value": "part_right_eye_0",
+          "confidence": 0.6333,
+          "truth": true
+        },
+        {
+          "predicate": "has_part",
+          "attribute": null,
+          "value": "part_right_leg_0",
+          "confidence": 0.2293,
+          "truth": false
+        },
+        {
+          "predicate": "has_part",
+          "attribute": null,
+          "value": "part_right_wing_0",
+          "confidence": 0.6253,
+          "truth": true
+        },
+        {
+          "predicate": "has_part",
+          "attribute": null,
+          "value": "part_tail_0",
+          "confidence": 0.6167,
+          "truth": true
+        },
+        {
+          "predicate": "has_part",
+          "attribute": null,
+          "value": "part_throat_0",
+          "confidence": 0.3983,
+          "truth": false
+        }
+      ],
+      "parts": {
+        "part_back_0": {
+          "part": "back",
+          "bbox": [
+            0.5408180952072144,
+            0.44040897488594055,
+            1.0,
+            0.6759758442640305
+          ],
+          "visibility": 0.8269,
+          "attributes": []
+        },
+        "part_beak_0": {
+          "part": "beak",
+          "bbox": [
+            0.5508354902267456,
+            0.2663385570049286,
+            0.9476965665817261,
+            0.6845885813236237
+          ],
+          "visibility": 0.566,
+          "attributes": [
+            {
+              "attribute": "bill_shape",
+              "value": "curved",
+              "confidence": 0.5173,
+              "truth": true,
+              "prototype_id": "proto_0_2",
+              "prototype_similarity": 0.2087
+            },
+            {
+              "attribute": "bill_shape",
+              "value": "dagger",
+              "confidence": 0.5079,
+              "truth": true,
+              "prototype_id": "proto_1_4",
+              "prototype_similarity": 0.1149
+            },
+            {
+              "attribute": "bill_shape",
+              "value": "hooked",
+              "confidence": 0.5097,
+              "truth": true,
+              "prototype_id": "proto_2_3",
+              "prototype_similarity": 0.1222
+            },
+            {
+              "attribute": "bill_shape",
+              "value": "needle",
+              "confidence": 0.5021,
+              "truth": true,
+              "prototype_id": "proto_3_2",
+              "prototype_similarity": 0.0411
+            },
+            {
+              "attribute": "bill_shape",
+              "value": "cone",
+              "confidence": 0.516,
+              "truth": true,
+              "prototype_id": "proto_4_3",
+              "prototype_similarity": 0.0748
+            },
+            {
+              "attribute": "bill_color",
+              "value": "black",
+              "confidence": 0.5135,
+              "truth": true,
+              "prototype_id": "proto_5_0",
+              "prototype_similarity": 0.004
+            },
+            {
+              "attribute": "bill_color",
+              "value": "yellow",
+              "confidence": 0.4897,
+              "truth": false,
+              "prototype_id": "proto_6_3",
+              "prototype_similarity": 0.1838
+            }
+          ]
+        },
+        "part_belly_0": {
+          "part": "belly",
+          "bbox": [
+            0.6419984102249146,
+            0.31654855608940125,
+            1.0,
+            0.8751778900623322
+          ],
+          "visibility": 0.3767,
+          "attributes": []
+        },
+        "part_breast_0": {
+          "part": "breast",
+          "bbox": [
+            0.8290663957595825,
+            0.44220733642578125,
+            0.9847760498523712,
+            0.9313685595989227
+          ],
+          "visibility": 0.6473,
+          "attributes": [
+            {
+              "attribute": "breast_color",
+              "value": "yellow",
+              "confidence": 0.5029,
+              "truth": true,
+              "prototype_id": "proto_13_1",
+              "prototype_similarity": 0.0484
+            },
+            {
+              "attribute": "breast_color",
+              "value": "white",
+              "confidence": 0.4848,
+              "truth": false,
+              "prototype_id": "proto_14_4",
+              "prototype_similarity": 0.0331
+            },
+            {
+              "attribute": "breast_color",
+              "value": "black",
+              "confidence": 0.4983,
+              "truth": false,
+              "prototype_id": "proto_15_2",
+              "prototype_similarity": 0.0384
+            },
+            {
+              "attribute": "breast_color",
+              "value": "red",
+              "confidence": 0.4959,
+              "truth": false,
+              "prototype_id": "proto_16_2",
+              "prototype_similarity": 0.0279
+            },
+            {
+              "attribute": "breast_pattern",
+              "value": "striped",
+              "confidence": 0.4873,
+              "truth": false,
+              "prototype_id": "proto_17_3",
+              "prototype_similarity": 0.1222
+            }
+          ]
+        },
+        "part_crown_0": {
+          "part": "crown",
+          "bbox": [
+            0.3583163022994995,
+            0.33385559916496277,
+            0.7062478959560394,
+            1.0
+          ],
+          "visibility": 0.5953,
+          "attributes": [
+            {
+              "attribute": "crown_color",
+              "value": "black",
+              "confidence": 0.5249,
+              "truth": true,
+              "prototype_id": "proto_7_0",
+              "prototype_similarity": 0.0073
+            },
+            {
+              "attribute": "crown_color",
+              "value": "yellow",
+              "confidence": 0.4952,
+              "truth": false,
+              "prototype_id": "proto_8_3",
+              "prototype_similarity": 0.0387
+            },
+            {
+              "attribute": "crown_color",
+              "value": "red",
+              "confidence": 0.4889,
+              "truth": false,
+              "prototype_id": "proto_9_1",
+              "prototype_similarity": 0.0201
+            },
+            {
+              "attribute": "crown_color",
+              "value": "white",
+              "confidence": 0.5033,
+              "truth": true,
+              "prototype_id": "proto_10_2",
+              "prototype_similarity": 0.0081
+            }
+          ]
+        },
+        "part_forehead_0": {
+          "part": "forehead",
+          "bbox": [
+            0.3575260639190674,
+            0.5279001593589783,
+            0.9327998757362366,
+            0.943487673997879
+          ],
+          "visibility": 0.6415,
+          "attributes": [
+            {
+              "attribute": "forehead_color",
+              "value": "black",
+              "confidence": 0.5016,
+              "truth": true,
+              "prototype_id": "proto_11_4",
+              "prototype_similarity": 0.0961
+            },
+            {
+              "attribute": "forehead_color",
+              "value": "yellow",
+              "confidence": 0.5052,
+              "truth": true,
+              "prototype_id": "proto_12_0",
+              "prototype_similarity": -0.0008
+            }
+          ]
+        },
+        "part_left_eye_0": {
+          "part": "left_eye",
+          "bbox": [
+            0.5136509537696838,
+            0.5156224966049194,
+            1.0,
+            0.8416148722171783
+          ],
+          "visibility": 0.4576,
+          "attributes": []
+        },
+        "part_left_leg_0": {
+          "part": "left_leg",
+          "bbox": [
+            0.38725486397743225,
+            0.4764484167098999,
+            0.8597836494445801,
+            1.0
+          ],
+          "visibility": 0.663,
+          "attributes": []
+        },
+        "part_left_wing_0": {
+          "part": "left_wing",
+          "bbox": [
+            0.5966396927833557,
+            0.4915356934070587,
+            0.9891612529754639,
+            0.9769136011600494
+          ],
+          "visibility": 0.5648,
+          "attributes": [
+            {
+              "attribute": "wing_color",
+              "value": "black",
+              "confidence": 0.5149,
+              "truth": true,
+              "prototype_id": "proto_21_1",
+              "prototype_similarity": 0.0664
+            },
+            {
+              "attribute": "wing_color",
+              "value": "brown",
+              "confidence": 0.5115,
+              "truth": true,
+              "prototype_id": "proto_22_0",
+              "prototype_similarity": 0.0922
+            },
+            {
+              "attribute": "wing_pattern",
+              "value": "striped",
+              "confidence": 0.4969,
+              "truth": false,
+              "prototype_id": "proto_23_1",
+              "prototype_similarity": 0.0196
+            }
+          ]
+        },
+        "part_nape_0": {
+          "part": "nape",
+          "bbox": [
+            0.4416252374649048,
+            0.6011640429496765,
+            1.0,
+            0.9884437918663025
+          ],
+          "visibility": 0.5576,
+          "attributes": []
+        },
+        "part_right_eye_0": {
+          "part": "right_eye",
+          "bbox": [
+            0.2570936381816864,
+            0.5440890789031982,
+            0.8319266140460968,
+            0.9432871639728546
+          ],
+          "visibility": 0.6333,
+          "attributes": []
+        },
+        "part_right_leg_0": {
+          "part": "right_leg",
+          "bbox": [
+            0.4284607172012329,
+            0.4569649398326874,
+            0.8954571187496185,
+            0.7433677911758423
+          ],
+          "visibility": 0.2293,
+          "attributes": []
+        },
+        "part_right_wing_0": {
+          "part": "right_wing",
+          "bbox": [
+            0.5655407309532166,
+            0.3586314618587494,
+            1.0,
+            0.6283999383449554
+          ],
+          "visibility": 0.6253,
+          "attributes": [
+            {
+              "attribute": "wing_color",
+              "value": "black",
+              "confidence": 0.4769,
+              "truth": false,
+              "prototype_id": "proto_24_1",
+              "prototype_similarity": 0.1165
+            },
+            {
+              "attribute": "wing_color",
+              "value": "brown",
+              "confidence": 0.5039,
+              "truth": true,
+              "prototype_id": "proto_25_2",
+              "prototype_similarity": 0.063
+            }
+          ]
+        },
+        "part_tail_0": {
+          "part": "tail",
+          "bbox": [
+            0.3998047709465027,
+            0.30497780442237854,
+            0.7010142803192139,
+            0.7005715370178223
+          ],
+          "visibility": 0.6167,
+          "attributes": [
+            {
+              "attribute": "tail_shape",
+              "value": "forked",
+              "confidence": 0.5187,
+              "truth": true,
+              "prototype_id": "proto_26_3",
+              "prototype_similarity": 0.1693
+            },
+            {
+              "attribute": "tail_color",
+              "value": "black",
+              "confidence": 0.5022,
+              "truth": true,
+              "prototype_id": "proto_27_3",
+              "prototype_similarity": 0.0684
+            }
+          ]
+        },
+        "part_throat_0": {
+          "part": "throat",
+          "bbox": [
+            0.6259796619415283,
+            0.23429320752620697,
+            0.9306007921695709,
+            0.6727282851934433
+          ],
+          "visibility": 0.3983,
+          "attributes": []
+        }
+      }
+    },
+    "predicted_class": "001.Black_footed_Albatross"
+  },
+  "decision_path": [
+    "has_part(belly) <= 0.500",
+    "has_part(left_wing) > 0.500",
+    "has_part(breast) > 0.500",
+    "crown:crown_color=red <= 0.000",
+    "tail:tail_color=black > -0.500",
+    "right_wing:wing_color=brown > -0.500",
+    "beak:bill_shape=hooked > 0.000",
+    "has_part(right_wing) > 0.500"
+  ],
+  "sufficient_conditions": [
+    "has_part(belly) <= 0.500",
+    "has_part(left_wing) > 0.500",
+    "has_part(breast) > 0.500",
+    "crown:crown_color=red <= 0.000",
+    "tail:tail_color=black > -0.500",
+    "right_wing:wing_color=brown > -0.500",
+    "beak:bill_shape=hooked > 0.000",
+    "has_part(right_wing) > 0.500"
+  ],
+  "verification_status": "verified",
+  "nl_explanation": "The model classifies this bird as 001.Black_footed_Albatross because it observed the following certified sufficient conditions: (1) the absence of the belly [confidence: 0.62], (2) the presence of the left_wing [confidence: 0.56], (3) the presence of the breast [confidence: 0.65], (4) no red crown color [confidence: 0.51], (5) a black tail color [confidence: 0.50], (6) a brown wing color on the right_wing [confidence: 0.50], (7) a hooked bill shape on the beak [confidence: 0.51], (8) the presence of the right_wing [confidence: 0.63]. These 8 conditions are mathematically sufficient, given the predicted concept values, to guarantee this prediction under the deployed decision rules.",
+  "audit_summary": "Audit PASSED [claim-binding]: 0 omitted conditions, 0 unsupported claims. Precision: 1.00, Recall: 1.00",
+  "predicted_class": "001.Black_footed_Albatross"
+}
