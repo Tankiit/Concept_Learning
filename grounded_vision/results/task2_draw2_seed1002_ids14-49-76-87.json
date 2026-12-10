@@ -19,12 +19,12 @@
   "concept_quality": {
     "beak:bill_shape=curved": {
       "n_observed": 5776,
-      "accuracy": 0.7424,
+      "accuracy": 0.7419,
       "gt_present_rate": 0.0206
     },
     "beak:bill_shape=dagger": {
       "n_observed": 5776,
-      "accuracy": 0.7159,
+      "accuracy": 0.7161,
       "gt_present_rate": 0.1361
     },
     "beak:bill_shape=hooked": {
@@ -34,17 +34,17 @@
     },
     "beak:bill_shape=needle": {
       "n_observed": 5776,
-      "accuracy": 0.9616,
+      "accuracy": 0.9617,
       "gt_present_rate": 0.0258
     },
     "beak:bill_shape=cone": {
       "n_observed": 5776,
-      "accuracy": 0.6293,
+      "accuracy": 0.6292,
       "gt_present_rate": 0.2531
     },
     "beak:bill_color=black": {
       "n_observed": 5776,
-      "accuracy": 0.6399,
+      "accuracy": 0.6402,
       "gt_present_rate": 0.4448
     },
     "beak:bill_color=yellow": {
@@ -54,12 +54,12 @@
     },
     "crown:crown_color=black": {
       "n_observed": 5692,
-      "accuracy": 0.7077,
+      "accuracy": 0.7075,
       "gt_present_rate": 0.3219
     },
     "crown:crown_color=yellow": {
       "n_observed": 5692,
-      "accuracy": 0.4866,
+      "accuracy": 0.4859,
       "gt_present_rate": 0.0708
     },
     "crown:crown_color=red": {
@@ -84,17 +84,17 @@
     },
     "breast:breast_color=yellow": {
       "n_observed": 5394,
-      "accuracy": 0.6114,
+      "accuracy": 0.6112,
       "gt_present_rate": 0.1455
     },
     "breast:breast_color=white": {
       "n_observed": 5394,
-      "accuracy": 0.6999,
+      "accuracy": 0.6997,
       "gt_present_rate": 0.3697
     },
     "breast:breast_color=black": {
       "n_observed": 5394,
-      "accuracy": 0.7644,
+      "accuracy": 0.7646,
       "gt_present_rate": 0.2062
     },
     "breast:breast_color=red": {
@@ -104,7 +104,7 @@
     },
     "breast:breast_pattern=striped": {
       "n_observed": 5394,
-      "accuracy": 0.7557,
+      "accuracy": 0.7555,
       "gt_present_rate": 0.1203
     },
     "belly:belly_color=yellow": {
@@ -114,7 +114,7 @@
     },
     "belly:belly_color=white": {
       "n_observed": 5091,
-      "accuracy": 0.7058,
+      "accuracy": 0.7056,
       "gt_present_rate": 0.4052
     },
     "belly:belly_color=black": {
@@ -149,20 +149,20 @@
     },
     "tail:tail_shape=forked": {
       "n_observed": 5397,
-      "accuracy": 0.7777,
+      "accuracy": 0.7775,
       "gt_present_rate": 0.0365
     },
     "tail:tail_color=black": {
       "n_observed": 5397,
-      "accuracy": 0.6681,
+      "accuracy": 0.668,
       "gt_present_rate": 0.2639
     }
   },
   "concept_quality_summary": {
     "n_concepts": 28,
     "mean_accuracy": 0.7092,
-    "median_accuracy": 0.7067,
-    "min_accuracy": 0.4866
+    "median_accuracy": 0.7066,
+    "min_accuracy": 0.4859
   },
   "blocks": [
     {
@@ -179,7 +179,7 @@
         "cem_acc": 0.9661,
         "tree_acc_full": 0.8983,
         "tree_acc_audited": 0.8983,
-        "tree_gt_bits_acc": 0.4915,
+        "tree_gt_bits_acc": 0.0,
         "teacher_agreement": 0.9237
       },
       "audit": {
@@ -207,17 +207,17 @@
         "n": 118,
         "frac_default_unique_min": 1.0,
         "frac_default_eq_conf": 0.4237,
-        "frac_default_eq_oracle": 0.5847,
+        "frac_default_eq_oracle": 0.5169,
         "frac_default_matches_native": 1.0,
         "oracle_gain_over_default": 0,
         "confidence_gain_over_default": 0,
-        "mean_n_sufficient_subsets": 2.38
+        "mean_n_sufficient_subsets": 2.14
       },
       "per_instance": [
         {
           "sid": 783,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -268,7 +268,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.005791305459667787,
+              "q": 0.011759020660734984,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -277,7 +277,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.005791305459667787,
+              "q": 0.011759020660734984,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -286,7 +286,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.005791305459667787,
+              "q": 0.011759020660734984,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 1,
@@ -303,8 +303,8 @@
         },
         {
           "sid": 785,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -355,7 +355,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.00207893016500895,
+              "q": 0.0020614103522185083,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -364,7 +364,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.0014617477722719183,
+              "q": 0.0014518104037025293,
               "n_supported": 2,
               "n_refuted": 3,
               "n_unresolved": 0,
@@ -373,7 +373,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.00207893016500895,
+              "q": 0.0020614103522185083,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -390,8 +390,8 @@
         },
         {
           "sid": 786,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -442,7 +442,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.0681165216162254,
+              "q": 0.06618324178567864,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -451,7 +451,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.030831688731554657,
+              "q": 0.03002126431515319,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -460,7 +460,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.030831688731554657,
+              "q": 0.03002126431515319,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -477,8 +477,8 @@
         },
         {
           "sid": 787,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -529,7 +529,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.0013541061335178982,
+              "q": 0.0013963394062078275,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -538,7 +538,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.0009521058751297724,
+              "q": 0.0009834141343331392,
               "n_supported": 2,
               "n_refuted": 3,
               "n_unresolved": 0,
@@ -547,7 +547,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.0013541061335178982,
+              "q": 0.0013963394062078275,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -564,8 +564,8 @@
         },
         {
           "sid": 795,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -616,7 +616,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.002104973407816796,
+              "q": 0.002087620157532571,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -625,7 +625,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.002104973407816796,
+              "q": 0.002087620157532571,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -634,7 +634,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.002104973407816796,
+              "q": 0.002087620157532571,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 1,
@@ -651,8 +651,8 @@
         },
         {
           "sid": 796,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -703,7 +703,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.010820613410000013,
+              "q": 0.010817471402778299,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -712,7 +712,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.010820613410000013,
+              "q": 0.010817471402778299,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -721,7 +721,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.010820613410000013,
+              "q": 0.010817471402778299,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -738,8 +738,8 @@
         },
         {
           "sid": 797,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -790,7 +790,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.02344466238833336,
+              "q": 0.024107507697620212,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -799,7 +799,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.016484528241796897,
+              "q": 0.01697843927342123,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -808,7 +808,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.016484528241796897,
+              "q": 0.01697843927342123,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -825,8 +825,8 @@
         },
         {
           "sid": 799,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -877,7 +877,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.01068130585862257,
+              "q": 0.01068402078749005,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -886,7 +886,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.006959032604860158,
+              "q": 0.007016371860441225,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -895,7 +895,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.006959032604860158,
+              "q": 0.007016371860441225,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -912,8 +912,8 @@
         },
         {
           "sid": 800,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -964,7 +964,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.004504348690852726,
+              "q": 0.004594000213515535,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -973,7 +973,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.003167120173255823,
+              "q": 0.00323546318539421,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -982,7 +982,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.003167120173255823,
+              "q": 0.00323546318539421,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -999,8 +999,8 @@
         },
         {
           "sid": 802,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -1051,7 +1051,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.0021419713652249066,
+              "q": 0.002123014980992772,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1060,7 +1060,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.0021419713652249066,
+              "q": 0.002123014980992772,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1069,7 +1069,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.0021419713652249066,
+              "q": 0.002123014980992772,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1086,8 +1086,8 @@
         },
         {
           "sid": 803,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -1138,7 +1138,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.07400001420686617,
+              "q": 0.0740144478844169,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1147,7 +1147,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.03349474327258153,
+              "q": 0.033573563988807675,
               "n_supported": 2,
               "n_refuted": 3,
               "n_unresolved": 0,
@@ -1156,7 +1156,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.07400001420686617,
+              "q": 0.0740144478844169,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1173,8 +1173,8 @@
         },
         {
           "sid": 804,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -1225,7 +1225,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.028153264731277165,
+              "q": 0.02808451439005304,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1234,7 +1234,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.028153264731277165,
+              "q": 0.02808451439005304,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1243,7 +1243,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.028153264731277165,
+              "q": 0.02808451439005304,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 1,
@@ -1260,8 +1260,8 @@
         },
         {
           "sid": 805,
-          "pred": 76,
-          "true": 14,
+          "pred": 2,
+          "true": 0,
           "correct": false,
           "len": 4,
           "verified_cert": true,
@@ -1312,7 +1312,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.02525506102835912,
+              "q": 0.02524772765629145,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 1,
@@ -1321,7 +1321,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.02525506102835912,
+              "q": 0.02524772765629145,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 1,
@@ -1330,7 +1330,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.02525506102835912,
+              "q": 0.02524772765629145,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 1,
@@ -1347,8 +1347,8 @@
         },
         {
           "sid": 808,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -1399,7 +1399,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.02662214410396829,
+              "q": 0.026614413768740266,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1408,7 +1408,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.02662214410396829,
+              "q": 0.026614413768740266,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1417,7 +1417,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.02662214410396829,
+              "q": 0.026614413768740266,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1434,8 +1434,8 @@
         },
         {
           "sid": 809,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -1486,7 +1486,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.004504348690852726,
+              "q": 0.004594000213515535,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1495,7 +1495,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.004504348690852726,
+              "q": 0.004594000213515535,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1504,7 +1504,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.004504348690852726,
+              "q": 0.004594000213515535,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 1,
@@ -1521,8 +1521,8 @@
         },
         {
           "sid": 811,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -1573,7 +1573,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.001065777607739185,
+              "q": 0.001054009674699331,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1582,7 +1582,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.001065777607739185,
+              "q": 0.001054009674699331,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1591,7 +1591,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.001065777607739185,
+              "q": 0.001054009674699331,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1608,8 +1608,8 @@
         },
         {
           "sid": 815,
-          "pred": 76,
-          "true": 14,
+          "pred": 2,
+          "true": 0,
           "correct": false,
           "len": 4,
           "verified_cert": true,
@@ -1660,7 +1660,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.12602948156006585,
+              "q": 0.1257142857142857,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 1,
@@ -1669,7 +1669,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.12602948156006585,
+              "q": 0.1257142857142857,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 1,
@@ -1678,7 +1678,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.12602948156006585,
+              "q": 0.1257142857142857,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 1,
@@ -1695,8 +1695,8 @@
         },
         {
           "sid": 817,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -1747,7 +1747,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.00207893016500895,
+              "q": 0.0020614103522185083,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1756,7 +1756,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.00207893016500895,
+              "q": 0.0020614103522185083,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1765,7 +1765,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.00207893016500895,
+              "q": 0.0020614103522185083,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1782,8 +1782,8 @@
         },
         {
           "sid": 820,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -1834,7 +1834,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.004504348690852726,
+              "q": 0.004594000213515535,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1843,7 +1843,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.002038810460070182,
+              "q": 0.0020838763855122004,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1852,7 +1852,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.002038810460070182,
+              "q": 0.0020838763855122004,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1869,8 +1869,8 @@
         },
         {
           "sid": 821,
-          "pred": 76,
-          "true": 14,
+          "pred": 2,
+          "true": 0,
           "correct": false,
           "len": 4,
           "verified_cert": true,
@@ -1921,7 +1921,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.10332942372976181,
+              "q": 0.10311487095872182,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -1930,7 +1930,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.02066588474595236,
+              "q": 0.020622974191744362,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -1939,7 +1939,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.10332942372976181,
+              "q": 0.10311487095872182,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -1956,8 +1956,8 @@
         },
         {
           "sid": 824,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -2008,7 +2008,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.0031462533941053437,
+              "q": 0.0033363068688670823,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -2017,7 +2017,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.0031462533941053437,
+              "q": 0.0033363068688670823,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -2026,7 +2026,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.0031462533941053437,
+              "q": 0.0033363068688670823,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -2043,8 +2043,8 @@
         },
         {
           "sid": 825,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -2095,7 +2095,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.8579622504224208,
+              "q": 0.855309540169146,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -2104,7 +2104,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.8579622504224208,
+              "q": 0.855309540169146,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -2113,7 +2113,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.8579622504224208,
+              "q": 0.855309540169146,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -2130,8 +2130,8 @@
         },
         {
           "sid": 826,
-          "pred": 87,
-          "true": 14,
+          "pred": 3,
+          "true": 0,
           "correct": false,
           "len": 2,
           "verified_cert": true,
@@ -2164,7 +2164,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.1013217787114846,
+              "q": 0.10131578947368422,
               "n_supported": 2,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -2173,34 +2173,34 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.10070770732535436,
-              "n_supported": 2,
-              "n_refuted": 1,
+              "q": 0.05882852292020373,
+              "n_supported": 3,
+              "n_refuted": 0,
               "n_unresolved": 0,
-              "all_supported": false,
-              "all_supported_grounded": false
+              "all_supported": true,
+              "all_supported_grounded": true
             },
             "oracle": {
               "size": 3,
-              "q": 0.1013217787114846,
+              "q": 0.05882852292020373,
               "n_supported": 3,
               "n_refuted": 0,
-              "n_unresolved": 1,
+              "n_unresolved": 0,
               "all_supported": true,
-              "all_supported_grounded": false
+              "all_supported_grounded": true
             },
             "n_min_size_subsets": 1,
             "default_is_unique_min": true,
             "default_eq_conf": false,
             "default_eq_oracle": false,
-            "n_sufficient_subsets": 4,
+            "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 827,
-          "pred": 76,
-          "true": 14,
+          "pred": 2,
+          "true": 0,
           "correct": false,
           "len": 4,
           "verified_cert": true,
@@ -2251,7 +2251,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.10261335303352109,
+              "q": 0.1055657496682884,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2260,7 +2260,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.10261335303352109,
+              "q": 0.1055657496682884,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2269,7 +2269,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.10261335303352109,
+              "q": 0.1055657496682884,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2286,8 +2286,8 @@
         },
         {
           "sid": 830,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -2338,7 +2338,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.002056648954144718,
+              "q": 0.002039437465592313,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -2347,7 +2347,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.0009309042634549781,
+              "q": 0.0009251056544954823,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -2356,7 +2356,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.0009309042634549781,
+              "q": 0.0009251056544954823,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -2373,8 +2373,8 @@
         },
         {
           "sid": 831,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -2425,7 +2425,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.06444961153783256,
+              "q": 0.0624516129032258,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -2434,7 +2434,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.06444961153783256,
+              "q": 0.0624516129032258,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -2443,7 +2443,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.06444961153783256,
+              "q": 0.0624516129032258,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -2460,8 +2460,8 @@
         },
         {
           "sid": 832,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -2512,7 +2512,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.0013541061335178982,
+              "q": 0.0013963394062078275,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -2521,7 +2521,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.0006129111972765226,
+              "q": 0.0006333910708571591,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -2530,7 +2530,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.0006129111972765226,
+              "q": 0.0006333910708571591,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -2547,8 +2547,8 @@
         },
         {
           "sid": 837,
-          "pred": 14,
-          "true": 14,
+          "pred": 0,
+          "true": 0,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -2599,7 +2599,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.005791305459667787,
+              "q": 0.006074125866300896,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -2608,7 +2608,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.004072011651328914,
+              "q": 0.004277886310507635,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -2617,7 +2617,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.004072011651328914,
+              "q": 0.004277886310507635,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -2634,8 +2634,8 @@
         },
         {
           "sid": 2830,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -2659,7 +2659,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2668,7 +2668,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2677,7 +2677,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2694,8 +2694,8 @@
         },
         {
           "sid": 2831,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -2719,7 +2719,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2728,7 +2728,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2737,7 +2737,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2754,8 +2754,8 @@
         },
         {
           "sid": 2834,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -2779,7 +2779,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2788,7 +2788,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2797,7 +2797,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2814,8 +2814,8 @@
         },
         {
           "sid": 2835,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -2839,7 +2839,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2848,7 +2848,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2857,7 +2857,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2874,8 +2874,8 @@
         },
         {
           "sid": 2836,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -2899,7 +2899,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2908,7 +2908,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2917,7 +2917,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2934,8 +2934,8 @@
         },
         {
           "sid": 2837,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -2959,7 +2959,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2968,7 +2968,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2977,7 +2977,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -2994,8 +2994,8 @@
         },
         {
           "sid": 2839,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -3019,7 +3019,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3028,7 +3028,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3037,7 +3037,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3054,8 +3054,8 @@
         },
         {
           "sid": 2845,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -3079,7 +3079,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3088,7 +3088,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3097,7 +3097,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3114,8 +3114,8 @@
         },
         {
           "sid": 2846,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -3139,7 +3139,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3148,7 +3148,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3157,7 +3157,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3174,8 +3174,8 @@
         },
         {
           "sid": 2847,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -3199,7 +3199,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3208,7 +3208,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3217,7 +3217,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3234,8 +3234,8 @@
         },
         {
           "sid": 2848,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -3259,7 +3259,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.1153846153846154,
+              "q": 0.12000000000000001,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3268,7 +3268,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.1153846153846154,
+              "q": 0.12000000000000001,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3277,7 +3277,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.1153846153846154,
+              "q": 0.12000000000000001,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3294,8 +3294,8 @@
         },
         {
           "sid": 2851,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -3319,7 +3319,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3328,7 +3328,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3337,7 +3337,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3354,8 +3354,8 @@
         },
         {
           "sid": 2852,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -3379,7 +3379,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3388,7 +3388,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3397,7 +3397,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3414,8 +3414,8 @@
         },
         {
           "sid": 2853,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -3439,7 +3439,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3448,7 +3448,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3457,7 +3457,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3474,8 +3474,8 @@
         },
         {
           "sid": 2858,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -3499,7 +3499,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3508,7 +3508,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3517,7 +3517,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3534,8 +3534,8 @@
         },
         {
           "sid": 2862,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -3559,7 +3559,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3568,7 +3568,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3577,7 +3577,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3594,8 +3594,8 @@
         },
         {
           "sid": 2863,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -3619,7 +3619,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3628,7 +3628,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3637,7 +3637,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3654,8 +3654,8 @@
         },
         {
           "sid": 2866,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -3679,7 +3679,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3688,7 +3688,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3697,7 +3697,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3714,8 +3714,8 @@
         },
         {
           "sid": 2867,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -3739,7 +3739,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3748,7 +3748,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3757,7 +3757,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3774,8 +3774,8 @@
         },
         {
           "sid": 2868,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -3799,7 +3799,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3808,7 +3808,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3817,7 +3817,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3834,8 +3834,8 @@
         },
         {
           "sid": 2869,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -3859,7 +3859,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3868,7 +3868,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3877,7 +3877,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3894,8 +3894,8 @@
         },
         {
           "sid": 2873,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -3919,7 +3919,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3928,7 +3928,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3937,7 +3937,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3954,8 +3954,8 @@
         },
         {
           "sid": 2874,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -3979,7 +3979,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3988,7 +3988,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -3997,7 +3997,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4014,8 +4014,8 @@
         },
         {
           "sid": 2875,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -4039,7 +4039,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4048,7 +4048,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4057,7 +4057,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4074,8 +4074,8 @@
         },
         {
           "sid": 2878,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -4099,7 +4099,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4108,7 +4108,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4117,7 +4117,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4134,8 +4134,8 @@
         },
         {
           "sid": 2879,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -4159,7 +4159,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4168,7 +4168,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4177,7 +4177,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4194,8 +4194,8 @@
         },
         {
           "sid": 2880,
-          "pred": 14,
-          "true": 49,
+          "pred": 0,
+          "true": 1,
           "correct": false,
           "len": 4,
           "verified_cert": true,
@@ -4281,8 +4281,8 @@
         },
         {
           "sid": 2883,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -4306,7 +4306,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4315,7 +4315,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4324,7 +4324,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4341,8 +4341,8 @@
         },
         {
           "sid": 2885,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -4366,7 +4366,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4375,7 +4375,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4384,7 +4384,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4401,8 +4401,8 @@
         },
         {
           "sid": 2887,
-          "pred": 49,
-          "true": 49,
+          "pred": 1,
+          "true": 1,
           "correct": true,
           "len": 1,
           "verified_cert": true,
@@ -4426,7 +4426,7 @@
           "selection": {
             "default": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4435,7 +4435,7 @@
             },
             "confidence": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4444,7 +4444,7 @@
             },
             "oracle": {
               "size": 1,
-              "q": 0.03846153846153846,
+              "q": 0.03816793893129771,
               "n_supported": 0,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4461,8 +4461,8 @@
         },
         {
           "sid": 4436,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -4513,7 +4513,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.10161906677393408,
+              "q": 0.10158817951959548,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -4522,7 +4522,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.1005115020134552,
+              "q": 0.10048396017699118,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -4531,7 +4531,7 @@
             },
             "oracle": {
               "size": 6,
-              "q": 0.1005115020134552,
+              "q": 0.10048396017699118,
               "n_supported": 6,
               "n_refuted": 0,
               "n_unresolved": 1,
@@ -4548,8 +4548,8 @@
         },
         {
           "sid": 4438,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -4600,7 +4600,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.34579679860528706,
+              "q": 0.34647842534268714,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -4609,7 +4609,7 @@
             },
             "confidence": {
               "size": 7,
-              "q": 0.00985998936115306,
+              "q": 0.009805284648754197,
               "n_supported": 6,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4618,7 +4618,7 @@
             },
             "oracle": {
               "size": 6,
-              "q": 0.19451069921547398,
+              "q": 0.19521430346156066,
               "n_supported": 6,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -4635,8 +4635,8 @@
         },
         {
           "sid": 4441,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -4687,7 +4687,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.10576703559124577,
+              "q": 0.10575551110989347,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -4696,7 +4696,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.02115340711824916,
+              "q": 0.0211511022219787,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -4705,7 +4705,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.02115340711824916,
+              "q": 0.0211511022219787,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -4722,8 +4722,8 @@
         },
         {
           "sid": 4442,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -4774,7 +4774,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.10645792629722099,
+              "q": 0.10646601954211195,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -4783,7 +4783,7 @@
             },
             "confidence": {
               "size": 7,
-              "q": 0.0030355226680371214,
+              "q": 0.00301297151762834,
               "n_supported": 6,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4792,7 +4792,7 @@
             },
             "oracle": {
               "size": 6,
-              "q": 0.0598825835421868,
+              "q": 0.05998552385096425,
               "n_supported": 6,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -4809,8 +4809,8 @@
         },
         {
           "sid": 4444,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -4861,7 +4861,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.10622584735481035,
+              "q": 0.10628550622178104,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -4870,7 +4870,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.021245169470962076,
+              "q": 0.021257101244356213,
               "n_supported": 4,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4879,7 +4879,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.10622584735481035,
+              "q": 0.10628550622178104,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -4896,8 +4896,8 @@
         },
         {
           "sid": 4446,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -4948,7 +4948,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.3487226133684839,
+              "q": 0.34868461620582897,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -4957,7 +4957,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.0697445226736968,
+              "q": 0.0697369232411658,
               "n_supported": 4,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -4966,7 +4966,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.3487226133684839,
+              "q": 0.34868461620582897,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -4983,8 +4983,8 @@
         },
         {
           "sid": 4447,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -5035,7 +5035,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.3450429594305013,
+              "q": 0.34531568271591756,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5044,7 +5044,7 @@
             },
             "confidence": {
               "size": 6,
-              "q": 0.27178768496679484,
+              "q": 0.27179685994414154,
               "n_supported": 6,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5053,7 +5053,7 @@
             },
             "oracle": {
               "size": 6,
-              "q": 0.27178768496679484,
+              "q": 0.27179685994414154,
               "n_supported": 6,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5070,8 +5070,8 @@
         },
         {
           "sid": 4451,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -5122,7 +5122,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.10486206325488456,
+              "q": 0.10480594568654322,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5131,7 +5131,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.10339634454017804,
+              "q": 0.10366675062473298,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5140,7 +5140,7 @@
             },
             "oracle": {
               "size": 6,
-              "q": 0.10339634454017804,
+              "q": 0.10366675062473298,
               "n_supported": 6,
               "n_refuted": 0,
               "n_unresolved": 1,
@@ -5157,8 +5157,8 @@
         },
         {
           "sid": 4455,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -5209,7 +5209,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.20474849010870158,
+              "q": 0.2046268212905144,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5218,7 +5218,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.2025168989358547,
+              "q": 0.2024026167112697,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5227,7 +5227,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.2025168989358547,
+              "q": 0.2024026167112697,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5244,8 +5244,8 @@
         },
         {
           "sid": 4457,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -5296,7 +5296,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.025304817692360943,
+              "q": 0.02531443446775255,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -5305,7 +5305,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.025304817692360943,
+              "q": 0.02531443446775255,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -5314,7 +5314,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.025304817692360943,
+              "q": 0.02531443446775255,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -5331,8 +5331,8 @@
         },
         {
           "sid": 4460,
-          "pred": 14,
-          "true": 76,
+          "pred": 0,
+          "true": 2,
           "correct": false,
           "len": 4,
           "verified_cert": true,
@@ -5418,8 +5418,8 @@
         },
         {
           "sid": 4461,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -5470,7 +5470,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.3413449155684767,
+              "q": 0.3416349103076494,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5479,7 +5479,7 @@
             },
             "confidence": {
               "size": 6,
-              "q": 0.2700996280138573,
+              "q": 0.2703371898956182,
               "n_supported": 6,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5488,7 +5488,7 @@
             },
             "oracle": {
               "size": 6,
-              "q": 0.2700996280138573,
+              "q": 0.2703371898956182,
               "n_supported": 6,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5505,8 +5505,8 @@
         },
         {
           "sid": 4462,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -5557,7 +5557,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.10750163145699768,
+              "q": 0.10747041595288663,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5566,7 +5566,7 @@
             },
             "confidence": {
               "size": 7,
-              "q": 0.001973253327350373,
+              "q": 0.0019588826934499684,
               "n_supported": 5,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -5575,7 +5575,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.08600130516559815,
+              "q": 0.0859763327623093,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5592,8 +5592,8 @@
         },
         {
           "sid": 4463,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -5644,7 +5644,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.04672186290246437,
+              "q": 0.04594258639095656,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5653,7 +5653,7 @@
             },
             "confidence": {
               "size": 7,
-              "q": 0.0008576062538099694,
+              "q": 0.0008374038248165684,
               "n_supported": 6,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -5662,7 +5662,7 @@
             },
             "oracle": {
               "size": 6,
-              "q": 0.016918232461523942,
+              "q": 0.016671948875893513,
               "n_supported": 6,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5679,8 +5679,8 @@
         },
         {
           "sid": 4464,
-          "pred": 14,
-          "true": 76,
+          "pred": 0,
+          "true": 2,
           "correct": false,
           "len": 4,
           "verified_cert": true,
@@ -5731,7 +5731,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.000765304879647246,
+              "q": 0.0007889914892591078,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -5740,7 +5740,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.00053810499350197,
+              "q": 0.0005556710488556362,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -5749,7 +5749,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.00053810499350197,
+              "q": 0.0005556710488556362,
               "n_supported": 3,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -5766,8 +5766,8 @@
         },
         {
           "sid": 4466,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -5818,7 +5818,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.7693080128638622,
+              "q": 0.7690846270685701,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5827,7 +5827,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.15386160257277245,
+              "q": 0.15381692541371403,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5836,7 +5836,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.15386160257277245,
+              "q": 0.15381692541371403,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5853,8 +5853,8 @@
         },
         {
           "sid": 4467,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -5905,7 +5905,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.3450429594305013,
+              "q": 0.34531568271591756,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5914,7 +5914,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.3412822732241743,
+              "q": 0.3415622513820489,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -5923,7 +5923,7 @@
             },
             "oracle": {
               "size": 6,
-              "q": 0.3412822732241743,
+              "q": 0.3415622513820489,
               "n_supported": 6,
               "n_refuted": 0,
               "n_unresolved": 1,
@@ -5940,8 +5940,8 @@
         },
         {
           "sid": 4468,
-          "pred": 14,
-          "true": 76,
+          "pred": 0,
+          "true": 2,
           "correct": false,
           "len": 4,
           "verified_cert": true,
@@ -5992,7 +5992,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.0011093778770926352,
+              "q": 0.001100232245186084,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -6001,7 +6001,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.0007227764956815652,
+              "q": 0.000722540578928175,
               "n_supported": 2,
               "n_refuted": 3,
               "n_unresolved": 0,
@@ -6010,7 +6010,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.0011093778770926352,
+              "q": 0.001100232245186084,
               "n_supported": 2,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -6027,8 +6027,8 @@
         },
         {
           "sid": 4469,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -6079,7 +6079,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.4054020104152292,
+              "q": 0.40516110615521855,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -6088,7 +6088,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.40098345989299233,
+              "q": 0.40075718108831404,
               "n_supported": 4,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -6097,7 +6097,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.40098345989299233,
+              "q": 0.40075718108831404,
               "n_supported": 4,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -6114,8 +6114,8 @@
         },
         {
           "sid": 4470,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -6166,7 +6166,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.4045182315074414,
+              "q": 0.4044741547987616,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6175,7 +6175,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.4001093134528643,
+              "q": 0.4000776965944272,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6184,7 +6184,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.4001093134528643,
+              "q": 0.4000776965944272,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6201,8 +6201,8 @@
         },
         {
           "sid": 4472,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -6253,7 +6253,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.10599811213592078,
+              "q": 0.10593512429641681,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6262,7 +6262,7 @@
             },
             "confidence": {
               "size": 6,
-              "q": 0.08349389755937145,
+              "q": 0.08338119460750226,
               "n_supported": 5,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -6271,7 +6271,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.1043673719492143,
+              "q": 0.10422649325937783,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6288,8 +6288,8 @@
         },
         {
           "sid": 4474,
-          "pred": 14,
-          "true": 76,
+          "pred": 0,
+          "true": 2,
           "correct": false,
           "len": 4,
           "verified_cert": true,
@@ -6340,7 +6340,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.9726890756302521,
+              "q": 0.9726315789473684,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 3,
@@ -6349,7 +6349,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.9726890756302521,
+              "q": 0.9726315789473684,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 3,
@@ -6358,7 +6358,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.9726890756302521,
+              "q": 0.9726315789473684,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 3,
@@ -6375,8 +6375,8 @@
         },
         {
           "sid": 4479,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -6427,7 +6427,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.4045182315074414,
+              "q": 0.4044741547987616,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6436,7 +6436,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.4001093134528643,
+              "q": 0.4000776965944272,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6445,7 +6445,7 @@
             },
             "oracle": {
               "size": 6,
-              "q": 0.4001093134528643,
+              "q": 0.4000776965944272,
               "n_supported": 6,
               "n_refuted": 0,
               "n_unresolved": 1,
@@ -6462,8 +6462,8 @@
         },
         {
           "sid": 4480,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -6514,7 +6514,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.3487226133684839,
+              "q": 0.34868461620582897,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -6523,7 +6523,7 @@
             },
             "confidence": {
               "size": 6,
-              "q": 0.27593745755369953,
+              "q": 0.2759156528237429,
               "n_supported": 5,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -6532,7 +6532,7 @@
             },
             "oracle": {
               "size": 6,
-              "q": 0.27593745755369953,
+              "q": 0.2759156528237429,
               "n_supported": 5,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -6549,8 +6549,8 @@
         },
         {
           "sid": 4481,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -6601,7 +6601,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.04547531289744084,
+              "q": 0.04472758605452698,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6610,7 +6610,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.044775692699018675,
+              "q": 0.044006173376228155,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6619,7 +6619,7 @@
             },
             "oracle": {
               "size": 6,
-              "q": 0.044775692699018675,
+              "q": 0.044006173376228155,
               "n_supported": 6,
               "n_refuted": 0,
               "n_unresolved": 1,
@@ -6636,8 +6636,8 @@
         },
         {
           "sid": 4486,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -6688,7 +6688,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.10599811213592078,
+              "q": 0.10593512429641681,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6697,7 +6697,7 @@
             },
             "confidence": {
               "size": 6,
-              "q": 0.08273023386218206,
+              "q": 0.08273028754577313,
               "n_supported": 6,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6706,7 +6706,7 @@
             },
             "oracle": {
               "size": 6,
-              "q": 0.08273023386218206,
+              "q": 0.08273028754577313,
               "n_supported": 6,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6723,8 +6723,8 @@
         },
         {
           "sid": 4487,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -6775,7 +6775,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.10599811213592078,
+              "q": 0.10593512429641681,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6784,7 +6784,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.1043673719492143,
+              "q": 0.10422649325937783,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6793,7 +6793,7 @@
             },
             "oracle": {
               "size": 5,
-              "q": 0.1043673719492143,
+              "q": 0.10422649325937783,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6810,8 +6810,8 @@
         },
         {
           "sid": 4488,
-          "pred": 14,
-          "true": 76,
+          "pred": 0,
+          "true": 2,
           "correct": false,
           "len": 4,
           "verified_cert": true,
@@ -6862,7 +6862,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.9269617599848928,
+              "q": 0.926692595896521,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -6871,7 +6871,7 @@
             },
             "confidence": {
               "size": 4,
-              "q": 0.9269617599848928,
+              "q": 0.926692595896521,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -6880,7 +6880,7 @@
             },
             "oracle": {
               "size": 4,
-              "q": 0.9269617599848928,
+              "q": 0.926692595896521,
               "n_supported": 3,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -6897,8 +6897,8 @@
         },
         {
           "sid": 4492,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -6949,7 +6949,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.03603485724753357,
+              "q": 0.036538420411043854,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6958,7 +6958,7 @@
             },
             "confidence": {
               "size": 6,
-              "q": 0.02944963690612785,
+              "q": 0.02988438374674179,
               "n_supported": 6,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6967,7 +6967,7 @@
             },
             "oracle": {
               "size": 6,
-              "q": 0.02944963690612785,
+              "q": 0.02988438374674179,
               "n_supported": 6,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -6984,8 +6984,8 @@
         },
         {
           "sid": 4493,
-          "pred": 76,
-          "true": 76,
+          "pred": 2,
+          "true": 2,
           "correct": true,
           "len": 4,
           "verified_cert": true,
@@ -7036,7 +7036,7 @@
           "selection": {
             "default": {
               "size": 4,
-              "q": 0.10698949987938193,
+              "q": 0.10704685607824871,
               "n_supported": 4,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -7045,7 +7045,7 @@
             },
             "confidence": {
               "size": 5,
-              "q": 0.10582340178805348,
+              "q": 0.10588330329478948,
               "n_supported": 5,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -7054,7 +7054,7 @@
             },
             "oracle": {
               "size": 6,
-              "q": 0.10582340178805348,
+              "q": 0.10588330329478948,
               "n_supported": 6,
               "n_refuted": 0,
               "n_unresolved": 1,
@@ -7071,8 +7071,8 @@
         },
         {
           "sid": 5090,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -7114,17 +7114,17 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.011416213576247764,
-              "n_supported": 1,
-              "n_refuted": 2,
+              "q": 0.11347828928328027,
+              "n_supported": 2,
+              "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
               "all_supported_grounded": false
             },
             "oracle": {
-              "size": 2,
-              "q": 0.22521075873143317,
-              "n_supported": 1,
+              "size": 3,
+              "q": 0.11347828928328027,
+              "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
@@ -7133,15 +7133,15 @@
             "n_min_size_subsets": 1,
             "default_is_unique_min": true,
             "default_eq_conf": false,
-            "default_eq_oracle": true,
+            "default_eq_oracle": false,
             "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5094,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -7174,7 +7174,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.22765063472197392,
+              "q": 0.22763717805151176,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -7183,7 +7183,7 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.2251694288939415,
+              "q": 0.17438260887432325,
               "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -7192,7 +7192,7 @@
             },
             "oracle": {
               "size": 3,
-              "q": 0.2251694288939415,
+              "q": 0.17438260887432325,
               "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -7203,14 +7203,14 @@
             "default_is_unique_min": true,
             "default_eq_conf": false,
             "default_eq_oracle": false,
-            "n_sufficient_subsets": 4,
+            "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5095,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -7243,7 +7243,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.22765063472197392,
+              "q": 0.22763717805151176,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -7252,7 +7252,7 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.2251694288939415,
+              "q": 0.17438260887432325,
               "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -7261,7 +7261,7 @@
             },
             "oracle": {
               "size": 3,
-              "q": 0.2251694288939415,
+              "q": 0.17438260887432325,
               "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -7272,14 +7272,14 @@
             "default_is_unique_min": true,
             "default_eq_conf": false,
             "default_eq_oracle": false,
-            "n_sufficient_subsets": 4,
+            "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5097,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -7312,7 +7312,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.22765063472197392,
+              "q": 0.22763717805151176,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -7321,17 +7321,17 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.011539893925998674,
-              "n_supported": 1,
-              "n_refuted": 2,
+              "q": 0.17438260887432325,
+              "n_supported": 2,
+              "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
               "all_supported_grounded": false
             },
             "oracle": {
-              "size": 2,
-              "q": 0.22765063472197392,
-              "n_supported": 1,
+              "size": 3,
+              "q": 0.17438260887432325,
+              "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
@@ -7340,15 +7340,15 @@
             "n_min_size_subsets": 1,
             "default_is_unique_min": true,
             "default_eq_conf": false,
-            "default_eq_oracle": true,
+            "default_eq_oracle": false,
             "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5098,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -7381,7 +7381,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.22765063472197392,
+              "q": 0.22763717805151176,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -7390,7 +7390,7 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.032521519245996264,
+              "q": 0.11470090366936637,
               "n_supported": 1,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -7399,7 +7399,7 @@
             },
             "oracle": {
               "size": 2,
-              "q": 0.22765063472197392,
+              "q": 0.22763717805151176,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -7416,8 +7416,8 @@
         },
         {
           "sid": 5100,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -7450,7 +7450,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.38455149501661123,
+              "q": 0.38452876376988976,
               "n_supported": 2,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -7459,7 +7459,7 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.3803601980682013,
+              "q": 0.29457019976867704,
               "n_supported": 3,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -7467,26 +7467,26 @@
               "all_supported_grounded": true
             },
             "oracle": {
-              "size": 4,
-              "q": 0.3803601980682013,
-              "n_supported": 4,
+              "size": 3,
+              "q": 0.29457019976867704,
+              "n_supported": 3,
               "n_refuted": 0,
-              "n_unresolved": 1,
+              "n_unresolved": 0,
               "all_supported": true,
-              "all_supported_grounded": false
+              "all_supported_grounded": true
             },
             "n_min_size_subsets": 1,
             "default_is_unique_min": true,
             "default_eq_conf": false,
             "default_eq_oracle": false,
-            "n_sufficient_subsets": 4,
+            "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5101,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -7519,7 +7519,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.1013217787114846,
+              "q": 0.10131578947368422,
               "n_supported": 2,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -7528,7 +7528,7 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.005136127031457744,
+              "q": 0.051140350877192986,
               "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -7537,7 +7537,7 @@
             },
             "oracle": {
               "size": 2,
-              "q": 0.1013217787114846,
+              "q": 0.10131578947368422,
               "n_supported": 2,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -7554,8 +7554,8 @@
         },
         {
           "sid": 5102,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -7588,7 +7588,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.22765063472197392,
+              "q": 0.22763717805151176,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -7597,7 +7597,7 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.011539893925998674,
+              "q": 0.11470090366936637,
               "n_supported": 1,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -7606,7 +7606,7 @@
             },
             "oracle": {
               "size": 2,
-              "q": 0.22765063472197392,
+              "q": 0.22763717805151176,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -7623,8 +7623,8 @@
         },
         {
           "sid": 5103,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -7657,7 +7657,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.38455149501661123,
+              "q": 0.38452876376988976,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -7666,7 +7666,7 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.37863531817020185,
+              "q": 0.29457019976867704,
               "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -7674,11 +7674,11 @@
               "all_supported_grounded": false
             },
             "oracle": {
-              "size": 4,
-              "q": 0.37863531817020185,
-              "n_supported": 3,
+              "size": 3,
+              "q": 0.29457019976867704,
+              "n_supported": 2,
               "n_refuted": 1,
-              "n_unresolved": 1,
+              "n_unresolved": 0,
               "all_supported": false,
               "all_supported_grounded": false
             },
@@ -7686,14 +7686,14 @@
             "default_is_unique_min": true,
             "default_eq_conf": false,
             "default_eq_oracle": false,
-            "n_sufficient_subsets": 4,
+            "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5104,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -7726,7 +7726,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.22765063472197392,
+              "q": 0.22763717805151176,
               "n_supported": 2,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -7734,17 +7734,17 @@
               "all_supported_grounded": true
             },
             "confidence": {
-              "size": 4,
-              "q": 0.14961313116997368,
+              "size": 3,
+              "q": 0.17438260887432325,
               "n_supported": 3,
-              "n_refuted": 1,
+              "n_refuted": 0,
               "n_unresolved": 0,
-              "all_supported": false,
-              "all_supported_grounded": false
+              "all_supported": true,
+              "all_supported_grounded": true
             },
             "oracle": {
               "size": 3,
-              "q": 0.22414831726471277,
+              "q": 0.17438260887432325,
               "n_supported": 3,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -7755,14 +7755,14 @@
             "default_is_unique_min": true,
             "default_eq_conf": false,
             "default_eq_oracle": false,
-            "n_sufficient_subsets": 4,
+            "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5105,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -7795,7 +7795,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.3242296918767507,
+              "q": 0.32421052631578945,
               "n_supported": 0,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -7804,17 +7804,17 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.016435606500664786,
-              "n_supported": 0,
-              "n_refuted": 3,
+              "q": 0.24836310960888458,
+              "n_supported": 1,
+              "n_refuted": 2,
               "n_unresolved": 0,
               "all_supported": false,
               "all_supported_grounded": false
             },
             "oracle": {
-              "size": 2,
-              "q": 0.3242296918767507,
-              "n_supported": 0,
+              "size": 3,
+              "q": 0.24836310960888458,
+              "n_supported": 1,
               "n_refuted": 2,
               "n_unresolved": 0,
               "all_supported": false,
@@ -7823,15 +7823,15 @@
             "n_min_size_subsets": 1,
             "default_is_unique_min": true,
             "default_eq_conf": false,
-            "default_eq_oracle": true,
+            "default_eq_oracle": false,
             "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5106,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -7864,7 +7864,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.5403828197945845,
+              "q": 0.5403508771929825,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -7872,17 +7872,17 @@
               "all_supported_grounded": false
             },
             "confidence": {
-              "size": 4,
-              "q": 0.362000691179315,
+              "size": 3,
+              "q": 0.41393851601480763,
               "n_supported": 2,
-              "n_refuted": 2,
+              "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
               "all_supported_grounded": false
             },
             "oracle": {
               "size": 3,
-              "q": 0.5334747027905694,
+              "q": 0.41393851601480763,
               "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -7893,14 +7893,14 @@
             "default_is_unique_min": true,
             "default_eq_conf": false,
             "default_eq_oracle": false,
-            "n_sufficient_subsets": 4,
+            "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5107,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -7933,7 +7933,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.22765063472197392,
+              "q": 0.22763717805151176,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -7942,17 +7942,17 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.011539893925998674,
-              "n_supported": 1,
-              "n_refuted": 2,
+              "q": 0.17438260887432325,
+              "n_supported": 2,
+              "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
               "all_supported_grounded": false
             },
             "oracle": {
-              "size": 2,
-              "q": 0.22765063472197392,
-              "n_supported": 1,
+              "size": 3,
+              "q": 0.17438260887432325,
+              "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
@@ -7961,15 +7961,15 @@
             "n_min_size_subsets": 1,
             "default_is_unique_min": true,
             "default_eq_conf": false,
-            "default_eq_oracle": true,
+            "default_eq_oracle": false,
             "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5108,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -8002,7 +8002,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.38455149501661123,
+              "q": 0.38452876376988976,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8011,7 +8011,7 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.3803601980682013,
+              "q": 0.3204406364749081,
               "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8020,7 +8020,7 @@
             },
             "oracle": {
               "size": 3,
-              "q": 0.3803601980682013,
+              "q": 0.3204406364749081,
               "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8031,14 +8031,14 @@
             "default_is_unique_min": true,
             "default_eq_conf": false,
             "default_eq_oracle": false,
-            "n_sufficient_subsets": 4,
+            "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5110,
-          "pred": 49,
-          "true": 87,
+          "pred": 1,
+          "true": 3,
           "correct": false,
           "len": 1,
           "verified_cert": true,
@@ -8097,8 +8097,8 @@
         },
         {
           "sid": 5113,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -8131,7 +8131,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.22765063472197392,
+              "q": 0.22763717805151176,
               "n_supported": 2,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -8140,7 +8140,7 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.011539893925998674,
+              "q": 0.11470090366936637,
               "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8149,7 +8149,7 @@
             },
             "oracle": {
               "size": 2,
-              "q": 0.22765063472197392,
+              "q": 0.22763717805151176,
               "n_supported": 2,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -8166,8 +8166,8 @@
         },
         {
           "sid": 5115,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -8200,7 +8200,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.38455149501661123,
+              "q": 0.38452876376988976,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8209,17 +8209,17 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.01949339375660241,
-              "n_supported": 1,
-              "n_refuted": 2,
+              "q": 0.29457019976867704,
+              "n_supported": 2,
+              "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
               "all_supported_grounded": false
             },
             "oracle": {
-              "size": 2,
-              "q": 0.38455149501661123,
-              "n_supported": 1,
+              "size": 3,
+              "q": 0.29457019976867704,
+              "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
@@ -8228,15 +8228,15 @@
             "n_min_size_subsets": 1,
             "default_is_unique_min": true,
             "default_eq_conf": false,
-            "default_eq_oracle": true,
+            "default_eq_oracle": false,
             "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5118,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -8269,7 +8269,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.38455149501661123,
+              "q": 0.38452876376988976,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8278,17 +8278,17 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.01949339375660241,
-              "n_supported": 1,
-              "n_refuted": 2,
+              "q": 0.29457019976867704,
+              "n_supported": 2,
+              "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
               "all_supported_grounded": false
             },
             "oracle": {
-              "size": 2,
-              "q": 0.38455149501661123,
-              "n_supported": 1,
+              "size": 3,
+              "q": 0.29457019976867704,
+              "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
@@ -8297,15 +8297,15 @@
             "n_min_size_subsets": 1,
             "default_is_unique_min": true,
             "default_eq_conf": false,
-            "default_eq_oracle": true,
+            "default_eq_oracle": false,
             "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5119,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -8338,7 +8338,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.22765063472197392,
+              "q": 0.22763717805151176,
               "n_supported": 2,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -8346,18 +8346,18 @@
               "all_supported_grounded": true
             },
             "confidence": {
-              "size": 4,
-              "q": 0.14664657411155466,
-              "n_supported": 3,
+              "size": 3,
+              "q": 0.09546075208611783,
+              "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
               "all_supported_grounded": false
             },
             "oracle": {
-              "size": 3,
-              "q": 0.21611074079597525,
-              "n_supported": 3,
+              "size": 2,
+              "q": 0.22763717805151176,
+              "n_supported": 2,
               "n_refuted": 0,
               "n_unresolved": 0,
               "all_supported": true,
@@ -8366,15 +8366,15 @@
             "n_min_size_subsets": 1,
             "default_is_unique_min": true,
             "default_eq_conf": false,
-            "default_eq_oracle": false,
-            "n_sufficient_subsets": 4,
+            "default_eq_oracle": true,
+            "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5120,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -8407,7 +8407,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.3242296918767507,
+              "q": 0.32421052631578945,
               "n_supported": 0,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -8416,7 +8416,7 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.016435606500664786,
+              "q": 0.24836310960888458,
               "n_supported": 0,
               "n_refuted": 3,
               "n_unresolved": 0,
@@ -8425,7 +8425,7 @@
             },
             "oracle": {
               "size": 2,
-              "q": 0.3242296918767507,
+              "q": 0.32421052631578945,
               "n_supported": 0,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -8442,8 +8442,8 @@
         },
         {
           "sid": 5122,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -8476,7 +8476,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.38455149501661123,
+              "q": 0.38452876376988976,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8484,17 +8484,17 @@
               "all_supported_grounded": false
             },
             "confidence": {
-              "size": 4,
-              "q": 0.2569311087583513,
+              "size": 3,
+              "q": 0.22327476605993596,
               "n_supported": 2,
-              "n_refuted": 2,
+              "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
               "all_supported_grounded": false
             },
             "oracle": {
               "size": 3,
-              "q": 0.37863531817020185,
+              "q": 0.22327476605993596,
               "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8505,14 +8505,14 @@
             "default_is_unique_min": true,
             "default_eq_conf": false,
             "default_eq_oracle": false,
-            "n_sufficient_subsets": 4,
+            "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5124,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -8545,7 +8545,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.3242296918767507,
+              "q": 0.32421052631578945,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8554,7 +8554,7 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.016435606500664786,
+              "q": 0.1891228070175438,
               "n_supported": 1,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -8563,7 +8563,7 @@
             },
             "oracle": {
               "size": 2,
-              "q": 0.3242296918767507,
+              "q": 0.32421052631578945,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8580,8 +8580,8 @@
         },
         {
           "sid": 5125,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -8623,7 +8623,7 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.4758881291450311,
+              "q": 0.3685736541457504,
               "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8632,7 +8632,7 @@
             },
             "oracle": {
               "size": 3,
-              "q": 0.4758881291450311,
+              "q": 0.3685736541457504,
               "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8643,14 +8643,14 @@
             "default_is_unique_min": true,
             "default_eq_conf": false,
             "default_eq_oracle": false,
-            "n_sufficient_subsets": 4,
+            "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5132,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -8683,7 +8683,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.38455149501661123,
+              "q": 0.38452876376988976,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8692,7 +8692,7 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.37863531817020185,
+              "q": 0.29457019976867704,
               "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8700,11 +8700,11 @@
               "all_supported_grounded": false
             },
             "oracle": {
-              "size": 4,
-              "q": 0.37863531817020185,
-              "n_supported": 3,
+              "size": 3,
+              "q": 0.29457019976867704,
+              "n_supported": 2,
               "n_refuted": 1,
-              "n_unresolved": 1,
+              "n_unresolved": 0,
               "all_supported": false,
               "all_supported_grounded": false
             },
@@ -8712,14 +8712,14 @@
             "default_is_unique_min": true,
             "default_eq_conf": false,
             "default_eq_oracle": false,
-            "n_sufficient_subsets": 4,
+            "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5133,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -8752,7 +8752,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.38455149501661123,
+              "q": 0.38452876376988976,
               "n_supported": 2,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -8761,7 +8761,7 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.37863531817020185,
+              "q": 0.3204406364749081,
               "n_supported": 3,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -8770,7 +8770,7 @@
             },
             "oracle": {
               "size": 3,
-              "q": 0.37863531817020185,
+              "q": 0.3204406364749081,
               "n_supported": 3,
               "n_refuted": 0,
               "n_unresolved": 0,
@@ -8781,14 +8781,14 @@
             "default_is_unique_min": true,
             "default_eq_conf": false,
             "default_eq_oracle": false,
-            "n_sufficient_subsets": 4,
+            "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5134,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -8821,7 +8821,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.38455149501661123,
+              "q": 0.38452876376988976,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8830,17 +8830,17 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.01949339375660241,
-              "n_supported": 1,
-              "n_refuted": 2,
+              "q": 0.29457019976867704,
+              "n_supported": 2,
+              "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
               "all_supported_grounded": false
             },
             "oracle": {
-              "size": 2,
-              "q": 0.38455149501661123,
-              "n_supported": 1,
+              "size": 3,
+              "q": 0.29457019976867704,
+              "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
@@ -8849,15 +8849,15 @@
             "n_min_size_subsets": 1,
             "default_is_unique_min": true,
             "default_eq_conf": false,
-            "default_eq_oracle": true,
+            "default_eq_oracle": false,
             "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5136,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -8890,7 +8890,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.48634453781512604,
+              "q": 0.4863157894736842,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8899,7 +8899,7 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.024653409750997172,
+              "q": 0.2039388794567063,
               "n_supported": 1,
               "n_refuted": 2,
               "n_unresolved": 0,
@@ -8908,7 +8908,7 @@
             },
             "oracle": {
               "size": 2,
-              "q": 0.48634453781512604,
+              "q": 0.4863157894736842,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8925,8 +8925,8 @@
         },
         {
           "sid": 5137,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -8959,7 +8959,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.38455149501661123,
+              "q": 0.38452876376988976,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8968,7 +8968,7 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.3803601980682013,
+              "q": 0.29457019976867704,
               "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -8976,11 +8976,11 @@
               "all_supported_grounded": false
             },
             "oracle": {
-              "size": 4,
-              "q": 0.3803601980682013,
-              "n_supported": 3,
+              "size": 3,
+              "q": 0.29457019976867704,
+              "n_supported": 2,
               "n_refuted": 1,
-              "n_unresolved": 1,
+              "n_unresolved": 0,
               "all_supported": false,
               "all_supported_grounded": false
             },
@@ -8988,14 +8988,14 @@
             "default_is_unique_min": true,
             "default_eq_conf": false,
             "default_eq_oracle": false,
-            "n_sufficient_subsets": 4,
+            "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5140,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -9028,7 +9028,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.38455149501661123,
+              "q": 0.38452876376988976,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -9037,17 +9037,17 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.01949339375660241,
-              "n_supported": 1,
-              "n_refuted": 2,
+              "q": 0.29457019976867704,
+              "n_supported": 2,
+              "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
               "all_supported_grounded": false
             },
             "oracle": {
-              "size": 2,
-              "q": 0.38455149501661123,
-              "n_supported": 1,
+              "size": 3,
+              "q": 0.29457019976867704,
+              "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
@@ -9056,15 +9056,15 @@
             "n_min_size_subsets": 1,
             "default_is_unique_min": true,
             "default_eq_conf": false,
-            "default_eq_oracle": true,
+            "default_eq_oracle": false,
             "n_sufficient_subsets": 2,
             "default_matches_native": true
           }
         },
         {
           "sid": 5141,
-          "pred": 87,
-          "true": 87,
+          "pred": 3,
+          "true": 3,
           "correct": true,
           "len": 2,
           "verified_cert": true,
@@ -9097,7 +9097,7 @@
           "selection": {
             "default": {
               "size": 2,
-              "q": 0.22765063472197392,
+              "q": 0.22763717805151176,
               "n_supported": 1,
               "n_refuted": 1,
               "n_unresolved": 0,
@@ -9106,17 +9106,17 @@
             },
             "confidence": {
               "size": 3,
-              "q": 0.011539893925998674,
-              "n_supported": 1,
-              "n_refuted": 2,
+              "q": 0.17438260887432325,
+              "n_supported": 2,
+              "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
               "all_supported_grounded": false
             },
             "oracle": {
-              "size": 2,
-              "q": 0.22765063472197392,
-              "n_supported": 1,
+              "size": 3,
+              "q": 0.17438260887432325,
+              "n_supported": 2,
               "n_refuted": 1,
               "n_unresolved": 0,
               "all_supported": false,
@@ -9125,7 +9125,7 @@
             "n_min_size_subsets": 1,
             "default_is_unique_min": true,
             "default_eq_conf": false,
-            "default_eq_oracle": true,
+            "default_eq_oracle": false,
             "n_sufficient_subsets": 2,
             "default_matches_native": true
           }

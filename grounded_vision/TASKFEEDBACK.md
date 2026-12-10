@@ -11,8 +11,8 @@ Result (B at c=0.14, setting T_tree_head):
 - $K = 200$: pre-registered tie-breaker, mean of $B$ over $c \in \{0.05; 0.10; 0.14; 0.20; 0.30\}$ = $(0.077 + 0.077 + 0.068 + 0.048 + 0.032)/5 = 0.060 \geq 0.027$ → **GRACEFUL**.
   - Only $7/519$ instances have all premises supported; $B$ rests on $2, 4, 5, 5, 5$ successes at the five coverages.
   - Join still open (open point 1: 81/600 instances dropped).
-- The 4 scores (calibrated, raw, oracle, random) at all coverage levels are in ``task1_abstention_K20_50.json`` and ``task1_abstention_K200.json``. The complete table is also in task1.log.
-- Figure: ``results/figures/task1_abstention_scaling.{png,pdf}``: calibrated-arm joint support vs coverage, one curve per $K$ ($K = 4, 10$ from the committed results, $K = 20, 50, 200$ from this run); grey horizontal lines are $R_K$.
+- The 4 scores (calibrated, raw, oracle, random) at all coverage levels are in ``results/run_indep/task1_abstention_K20_50.json`` and ``results/run_indep/task1_abstention_K200.json``. The complete table is also in task1.log.
+- Figure: ``results/run_indep/figures/task1_abstention_scaling.{png,pdf}``: calibrated-arm joint support vs coverage, one curve per $K$ ($K = 4, 10$ from the committed results, $K = 20, 50, 200$ from this run); grey horizontal lines are $R_K$.
 Command line used: .venv/bin/python scripts/tasks/task1_calibrated_scaling.py --cache-dir cache/cub_bound_local --data-dir data/CUB_200_2011 --resume 2>&1 | tee task1.log
 
 Discrepancies / Issues:
@@ -60,7 +60,7 @@ Result: **SUBSET-SPECIFIC** (0/5 draws dominated; pre-registered criterion: lite
 - Draws 1 and 3 pass the share threshold ($\geq 80\%$), but no top literal has marginal support $\leq 0.10$: all top literals are **negative** literals (``|0``) with marginal support $0.90$–$0.98$.
 - Wilson CI excluding the committed $25.4\%$: draws 0 (barely, lower bound $0.2576$), 1 and 3 (body-only flag per pre-registration).
 - No draw has P(all) $> 50\%$ (max $0.431$; the upper CI bound of draw 1 reaches $0.525$).
-- Summary in ``task2_subset_sensitivity.json``; per-instance dumps in the five ``task2_draw*.json``.
+- Summary in ``task2_subset_sensitivity.json``; per-instance dumps in the five ``results/run_indep/task2_draw*.json``.
 
 Command line used: .venv/bin/python scripts/tasks/task2_subset_sensitivity.py --cache-dir cache/cub_bound_local --data-dir data/CUB_200_2011 2>&1 | tee task2.log
 
@@ -113,7 +113,7 @@ Side-by-side with the committed ``guarantee_scaling_cub.json`` (trusted-only, pe
 - Coverages match exactly, but supports do not: same covered instances, different support counts. Cause not yet determined (candidate: different ground-truth / unknown handling in the support definition).
 
 Command line used: .venv/bin/python scripts/tasks/task3_forcing_sweep.py --cache-dir cache/cub_bound_local --data-dir data/CUB_200_2011 2>&1 | tee task3_v2.log\
-(v1: same command on the code of commit ``848faba``, output ``task3_forcing_sweep.json``, log ``task3.log``.)
+(v1: same command on the code of commit ``848faba``, output ``results/run_indep/task3_forcing_sweep.json``, log ``task3.log``.)
 
 Discrepancies / Issues:
 - **v1 is degenerate, v2 is the reference.** In v1, the trusted set was taken from the reason literals; the reason is already greedy-irreducible, so a subset of it forces only if it is the whole reason, i.e. forcing $\equiv$ ranking (all columns identical in ``task3.log``). v2 takes the trusted set among **all literals read** on the image (``task3_forcing_sweep.py:247``), in line with the pre-registration ("minimal trusted reason, greedy irreducibility over kept literals"). Docstring updated accordingly (``task3_forcing_sweep.py:9``).

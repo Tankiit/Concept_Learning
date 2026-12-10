@@ -528,10 +528,13 @@ def main():
         tree_store = {}          # block_name -> sklearn tree
         for K in classes:
             sel = class_ids if class_ids is not None else range(int(K))
-            tr_ids = [s for s in sorted(fit_sids) if sid_to_label_tr[s] in sel]
-            te_ids = [s for s in te_pooled.keys() if sid_to_label_te[s] in sel]
-            y_tr = np.array([sid_to_label_tr[s] for s in tr_ids])
-            y_te = np.array([sid_to_label_te[s] for s in te_ids])
+            # labels remapped to 0..len(sel)-1 so K-output heads and reason
+            # extraction see contiguous ids (identity when --class-ids is absent)
+            remap = {c: i for i, c in enumerate(sorted(sel))}
+            tr_ids = [s for s in sorted(fit_sids) if sid_to_label_tr[s] in remap]
+            te_ids = [s for s in te_pooled.keys() if sid_to_label_te[s] in remap]
+            y_tr = np.array([remap[sid_to_label_tr[s]] for s in tr_ids])
+            y_te = np.array([remap[sid_to_label_te[s]] for s in te_ids])
 
             # ================= context heads =================================
             majority = int(np.bincount(y_tr).argmax())
@@ -560,8 +563,7 @@ def main():
             cem_parts_te = {p: torch.from_numpy(np.stack([
                 te_pooled[s].get(p, np.zeros(384, dtype=np.float32))
                 for s in te_ids])).float() for p in parts}
-            cem_classes = np.array(sorted(sel))
-            y_tr_t = torch.from_numpy(np.searchsorted(cem_classes, y_tr)).long()
+            y_tr_t = torch.from_numpy(y_tr).long()
             gt_bits_tr = torch.from_numpy(np.stack(
                 [tr_gt[s] for s in tr_ids])).float()
             obs_mask = torch.from_numpy(np.stack([
@@ -588,7 +590,6 @@ def main():
                 cem_pred = torch.cat([
                     cem({p: cem_parts_te[p][i:i + bs] for p in parts}).argmax(dim=1)
                     for i in range(0, len(te_ids), bs)]).numpy()
-            cem_pred = cem_classes[cem_pred]
             cem_acc = float(np.mean(cem_pred == y_te))
 
             # ================= deployed Boolean models =======================
